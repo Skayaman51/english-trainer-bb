@@ -291,7 +291,584 @@ What was essential to success?|Involving affected people|Avoiding all changes|Bu
 `);
 DATA.forEach((l,i)=>l.id="L"+(i+1));
 
-const KEY="englishTrainerBB_v1",cats=[["Vocabulaire","Aa","#e8e5ff"],["Grammaire","✦","#fde9d7"],["Écoute","♫","#d9f4ed"],["Lecture","▤","#e3edff"],["Expression","✎","#fde7f1"],["Professionnel","💼","#e9e9ff"],["Voyage","✈","#dff3fa"]];
+// V2 — append-only: V1 IDs remain unchanged.
+vocab("A1","Family & friends","Vocabulaire","👥","Parler de son entourage",`
+My mother|Ma mère
+My father|Mon père
+My brother is tall|Mon frère est grand
+My sister is funny|Ma sœur est drôle
+I have a son|J'ai un fils
+I have a daughter|J'ai une fille
+This is my friend|Voici mon ami|This is my friend
+My parents live nearby|Mes parents habitent près d'ici|My parents live close by
+We have a dog|Nous avons un chien
+They are married|Ils sont mariés
+`);
+vocab("A1","Shopping basics","Vocabulaire","🛍️","Faire ses courses",`
+I'd like some bread|Je voudrais du pain|I would like some bread
+How much does this cost?|Combien cela coûte-t-il ?|How much is this?
+It's too expensive|C'est trop cher|It is too expensive
+Do you have milk?|Avez-vous du lait ?
+A kilo of apples|Un kilo de pommes
+I need a bag|J'ai besoin d'un sac
+Here is your change|Voici votre monnaie|Here's your change
+Can I try it on?|Puis-je l'essayer ?
+The shop is closed|Le magasin est fermé
+I'm looking for shoes|Je cherche des chaussures|I am looking for shoes
+`);
+vocab("A1","First day at work","Professionnel","💼","Les bases du travail",`
+I work here|Je travaille ici
+My colleague|Mon collègue
+Where is the office?|Où est le bureau ?
+I start at eight|Je commence à huit heures
+I finish at five|Je termine à cinq heures
+I need help|J'ai besoin d'aide
+Can you repeat, please?|Pouvez-vous répéter, s'il vous plaît ?|Could you repeat, please?
+I'm new here|Je suis nouveau ici|I am new here
+The meeting is today|La réunion est aujourd'hui
+Thank you for your help|Merci pour votre aide|Thanks for your help
+`);
+vocab("A1","Simple directions","Voyage","🧭","Se déplacer facilement",`
+Where is the station?|Où est la gare ?
+On the left|À gauche
+On the right|À droite
+Near the hotel|Près de l'hôtel
+It's far away|C'est loin|It is far away
+Walk straight ahead|Marchez tout droit|Go straight ahead
+I need a ticket|J'ai besoin d'un billet
+One ticket, please|Un billet, s'il vous plaît
+Where is the toilet?|Où sont les toilettes ?|Where is the bathroom?~Where is the restroom?
+I don't understand|Je ne comprends pas|I do not understand
+`);
+vocab("A2","Making plans","Vocabulaire","📅","Organiser son temps",`
+Are you free tomorrow?|Es-tu libre demain ?
+Let's meet at six|Retrouvons-nous à six heures|Let us meet at six
+I'm busy this afternoon|Je suis occupé cet après-midi|I am busy this afternoon
+Can we change the date?|Pouvons-nous changer la date ?
+I'll be there on time|Je serai là à l'heure|I will be there on time
+Something came up|J'ai eu un imprévu
+I'm looking forward to it|J'ai hâte|I am looking forward to it
+See you next week|À la semaine prochaine
+We should leave early|Nous devrions partir tôt
+Could you remind me?|Pourrais-tu me le rappeler ?
+`);
+vocab("A2","House & chores","Vocabulaire","🏡","La maison et les tâches",`
+Do the washing-up|Faire la vaisselle|Do the dishes
+Make the bed|Faire le lit
+Take out the rubbish|Sortir les poubelles|Take out the trash
+Clean the kitchen|Nettoyer la cuisine
+Do the laundry|Faire la lessive
+The light doesn't work|La lumière ne fonctionne pas|The light does not work
+We need to fix the door|Nous devons réparer la porte
+Put the books away|Range les livres
+Water the plants|Arroser les plantes
+Vacuum the floor|Passer l'aspirateur sur le sol
+`);
+vocab("A2","Emails at work","Professionnel","✉️","Écrire des mails simples",`
+Please find the file attached|Veuillez trouver le fichier ci-joint
+Thank you for your email|Merci pour votre e-mail|Thanks for your email
+Could you confirm the date?|Pourriez-vous confirmer la date ?
+I'm waiting for your reply|J'attends votre réponse|I am waiting for your reply
+I have a question|J'ai une question
+I'll send it tomorrow|Je l'enverrai demain|I will send it tomorrow
+Please let me know|Merci de me tenir informé
+Sorry for the delay|Désolé pour le retard
+Best regards|Cordialement|Kind regards
+Have a nice day|Bonne journée
+`);
+vocab("A2","At the restaurant","Voyage","🍽️","Gérer une commande",`
+Do you have a table available?|Avez-vous une table disponible ?
+What do you recommend?|Que recommandez-vous ?
+I'd like the chicken|Je voudrais le poulet|I would like the chicken
+Without onions, please|Sans oignons, s'il vous plaît
+Can I have some more water?|Puis-je avoir un peu plus d'eau ?|Could I have some more water?
+My order is wrong|Ma commande est incorrecte
+This is delicious|C'est délicieux|It's delicious
+Could we have the menu?|Pourrions-nous avoir le menu ?
+Is service included?|Le service est-il compris ?
+Can we pay separately?|Pouvons-nous payer séparément ?
+`);
+vocab("B1","Opinions & feelings","Vocabulaire","💬","Exprimer ses idées",`
+In my opinion|À mon avis
+I agree with you|Je suis d'accord avec toi
+I'm not convinced|Je ne suis pas convaincu|I am not convinced
+It depends on the situation|Cela dépend de la situation
+That's a good point|C'est un bon argument|That is a good point
+I'm worried about the result|Je m'inquiète du résultat|I am worried about the result
+I'm proud of you|Je suis fier de toi|I am proud of you
+I didn't expect that|Je ne m'attendais pas à cela|I did not expect that
+It's worth a try|Cela vaut la peine d'essayer|It is worth a try
+Let's look at it differently|Regardons cela autrement|Let us look at it differently
+`);
+vocab("B1","Solving problems","Vocabulaire","🛠️","Expliquer une difficulté",`
+We ran into a problem|Nous avons rencontré un problème|We encountered a problem
+It doesn't work properly|Cela ne fonctionne pas correctement|It does not work properly
+I'm trying to sort it out|J'essaie de régler le problème|I am trying to sort it out
+What went wrong?|Qu'est-ce qui s'est mal passé ?
+Could we find another solution?|Pourrions-nous trouver une autre solution ?
+We need to figure it out|Nous devons comprendre ce qui se passe
+I made a mistake|J'ai fait une erreur
+The issue has been resolved|Le problème a été résolu
+Let's try again|Réessayons|Let us try again
+It was my fault|C'était de ma faute
+`);
+vocab("B1","Production & improvement","Professionnel","🏭","Méthodes, qualité et performance",`
+We need to improve efficiency|Nous devons améliorer l'efficacité
+The production line has stopped|La ligne de production s'est arrêtée
+We're short of components|Nous manquons de composants|We are short of components
+The parts are out of stock|Les pièces sont en rupture de stock
+We should update the standard|Nous devrions mettre à jour le standard
+The trial was successful|L'essai a été concluant
+We reduced the cycle time|Nous avons réduit le temps de cycle
+The new process saves space|Le nouveau processus permet de gagner de la place
+We need reliable data|Nous avons besoin de données fiables
+I'll follow up with the supplier|Je ferai le suivi auprès du fournisseur|I will follow up with the supplier
+`);
+vocab("B1","Unexpected travel problems","Voyage","🧳","Faire face aux imprévus",`
+My luggage hasn't arrived|Mon bagage n'est pas arrivé|My luggage has not arrived
+I've missed my connection|J'ai raté ma correspondance|I have missed my connection
+Is there another flight?|Y a-t-il un autre vol ?
+I'd like to request a refund|Je voudrais demander un remboursement|I would like to request a refund
+Our room isn't ready yet|Notre chambre n'est pas encore prête|Our room is not ready yet
+Could you look into this?|Pourriez-vous examiner ce problème ?
+The booking was cancelled|La réservation a été annulée|The booking was canceled
+We need a place to stay|Nous avons besoin d'un endroit où dormir
+How long will the delay be?|Combien de temps durera le retard ?
+I'd like to make a complaint|Je voudrais déposer une réclamation|I would like to make a complaint
+`);
+vocab("B2","Nuanced opinions","Vocabulaire","💬","Exprimer une idée avec nuance",`
+I wouldn't go that far|Je n'irais pas jusque-là|I would not go that far
+It's a matter of perspective|C'est une question de point de vue|It is a matter of perspective
+That may well be true|Cela pourrait bien être vrai
+I'm inclined to agree|J'ai tendance à être d'accord|I am inclined to agree
+There is more to it than that|C'est plus complexe que cela
+We shouldn't jump to conclusions|Nous ne devrions pas tirer de conclusions hâtives|We should not jump to conclusions
+To a certain extent|Dans une certaine mesure
+It's not necessarily the case|Ce n'est pas nécessairement le cas|It is not necessarily the case
+I see it differently|Je vois les choses autrement
+The evidence is inconclusive|Les preuves ne permettent pas de conclure
+`);
+vocab("B2","Phrasal verbs in context","Vocabulaire","🔗","Verbes à particule fréquents",`
+We put off the meeting|Nous avons reporté la réunion|We postponed the meeting
+I came across an interesting article|Je suis tombé sur un article intéressant
+She turned down the offer|Elle a refusé l'offre
+We need to carry out a test|Nous devons effectuer un essai
+He brought up an important issue|Il a soulevé un problème important
+I'm trying to cut down on coffee|J'essaie de réduire ma consommation de café|I am trying to cut down on coffee
+They called off the event|Ils ont annulé l'événement
+We ran out of time|Nous avons manqué de temps
+She came up with a solution|Elle a trouvé une solution
+I need to catch up on my emails|Je dois rattraper mon retard dans mes e-mails
+`);
+vocab("B2","Leading a meeting","Professionnel","🗂️","Animer une réunion et décider",`
+Let's stick to the agenda|Restons-en à l'ordre du jour|Let us stick to the agenda
+Can we reach a consensus?|Pouvons-nous parvenir à un consensus ?
+I'd like to challenge that assumption|J'aimerais remettre cette hypothèse en question|I would like to challenge that assumption
+We need to allocate resources|Nous devons affecter des ressources
+Let's recap the key decisions|Récapitulons les décisions principales|Let us recap the key decisions
+Who will take ownership of this action?|Qui prendra en charge cette action ?
+We should reassess the priorities|Nous devrions réévaluer les priorités
+We need a realistic timeframe|Nous avons besoin d'un délai réaliste
+The figures need to be verified|Les chiffres doivent être vérifiés
+We have agreed on a way forward|Nous sommes convenus de la marche à suivre
+`);
+vocab("B2","Travel with confidence","Voyage","🌍","Négocier et expliquer ses besoins",`
+Could you make an exception?|Pourriez-vous faire une exception ?
+I'd appreciate an alternative arrangement|J'apprécierais une autre solution|I would appreciate an alternative arrangement
+The description was misleading|La description était trompeuse
+We were charged twice|Nous avons été débités deux fois
+Could you waive the fee?|Pourriez-vous renoncer aux frais ?
+We'd prefer a quieter room|Nous préférerions une chambre plus calme|We would prefer a quieter room
+I'd like to speak to the manager|Je voudrais parler au responsable|I would like to speak to the manager
+What's the quickest way to get there?|Quel est le moyen le plus rapide pour y arriver ?|What is the quickest way to get there?
+Is there any flexibility?|Y a-t-il une marge de flexibilité ?
+I'd rather avoid the rush hour|Je préférerais éviter l'heure de pointe
+`);
+vocab("C1","Precision & nuance","Vocabulaire","✦","Choisir un vocabulaire précis",`
+The outcome remains uncertain|L'issue demeure incertaine
+The claim is somewhat misleading|L'affirmation est quelque peu trompeuse
+It is hardly surprising|Ce n'est guère surprenant
+The findings are broadly consistent|Les conclusions sont globalement cohérentes
+Her argument is compelling|Son argument est convaincant
+The issue is far from trivial|Le problème est loin d'être anodin
+We must distinguish between the two|Nous devons faire la distinction entre les deux
+The discrepancy is negligible|L'écart est négligeable
+The explanation is plausible|L'explication est plausible
+The implications are far-reaching|Les implications sont de grande portée
+`);
+vocab("C1","Idiomatic expressions","Vocabulaire","💬","Expressions idiomatiques en contexte",`
+Let's get straight to the point|Allons droit au but|Let us get straight to the point
+We're on the same page|Nous sommes sur la même longueur d'onde|We are on the same page
+It's easier said than done|C'est plus facile à dire qu'à faire|It is easier said than done
+He went the extra mile|Il a fait des efforts supplémentaires
+Let's take a step back|Prenons du recul|Let us take a step back
+That rings a bell|Cela me dit quelque chose
+She hit the nail on the head|Elle a mis le doigt sur le problème
+We need to think outside the box|Nous devons sortir des sentiers battus
+It slipped my mind|Cela m'est sorti de l'esprit
+We're back to square one|Nous sommes revenus à la case départ|We are back to square one
+`);
+vocab("C1","Strategic decision-making","Professionnel","📊","Décisions, risques et arbitrages",`
+We need to weigh the trade-offs|Nous devons peser les compromis
+The costs are likely to outweigh the benefits|Les coûts risquent de dépasser les avantages
+We should mitigate the underlying risks|Nous devrions atténuer les risques sous-jacents
+The proposal hinges on this assumption|La proposition repose sur cette hypothèse
+We must ensure regulatory compliance|Nous devons garantir le respect de la réglementation
+The savings are contingent on demand|Les économies dépendent de la demande
+The outcome warrants further investigation|Le résultat mérite une analyse approfondie
+We need to align stakeholder expectations|Nous devons harmoniser les attentes des parties prenantes
+The project is commercially viable|Le projet est viable commercialement
+Let's establish clear accountability|Établissons des responsabilités claires|Let us establish clear accountability
+`);
+vocab("C1","Complex travel situations","Voyage","🗺️","Résoudre un litige avec diplomatie",`
+I would be grateful if you could reconsider|Je vous serais reconnaissant de reconsidérer votre décision
+The cancellation caused considerable inconvenience|L'annulation a causé un désagrément considérable
+I was assured that the service was included|On m'avait assuré que le service était inclus
+Could you provide written confirmation?|Pourriez-vous fournir une confirmation écrite ?
+We were unable to reach the accommodation|Nous n'avons pas pu rejoindre l'hébergement
+I would like the matter to be escalated|Je voudrais que le problème soit transmis à un niveau supérieur
+The arrangements fell through at the last minute|Les arrangements sont tombés à l'eau à la dernière minute
+This is not what was agreed upon|Ce n'est pas ce qui avait été convenu
+We are seeking a mutually satisfactory outcome|Nous recherchons une issue satisfaisante pour les deux parties
+I appreciate your willingness to help|J'apprécie votre volonté d'aider
+`);
+vocab("C2","Refined distinctions","Vocabulaire","✦","Nuances fines et registre soutenu",`
+The distinction is subtle yet consequential|La distinction est subtile mais lourde de conséquences
+The premise is fundamentally flawed|Le postulat est fondamentalement erroné
+His account was deliberately evasive|Son récit était délibérément évasif
+The argument rests on a tenuous premise|L'argument repose sur un postulat fragile
+The omission was inadvertent|L'omission était involontaire
+The criticism is not entirely unwarranted|La critique n'est pas entièrement injustifiée
+The conclusion is open to interpretation|La conclusion est sujette à interprétation
+The response was remarkably measured|La réponse était remarquablement mesurée
+The effect is by no means negligible|L'effet est loin d'être négligeable
+The evidence is circumstantial|Les preuves sont indirectes
+`);
+vocab("C2","Subtle idioms & rhetoric","Vocabulaire","🗣️","Comprendre les sous-entendus",`
+That is beside the point|Ce n'est pas la question
+There is no getting around it|On ne peut pas y échapper
+That begs the question|Cela présuppose ce qu'il faudrait démontrer
+He is splitting hairs|Il coupe les cheveux en quatre
+The devil is in the details|Le diable se cache dans les détails
+That is a double-edged sword|C'est une arme à double tranchant
+It leaves much to be desired|Cela laisse beaucoup à désirer
+She took it with a pinch of salt|Elle l'a pris avec prudence|She took it with a grain of salt
+We are not out of the woods yet|Nous ne sommes pas encore sortis d'affaire
+He made light of the incident|Il a minimisé l'incident
+`);
+vocab("C2","Executive communication","Professionnel","🎙️","Communication stratégique de haut niveau",`
+The initiative is predicated on sustained demand|L'initiative repose sur une demande soutenue
+The proposal fails to account for opportunity costs|La proposition ne tient pas compte des coûts d'opportunité
+The discrepancy calls into question the methodology|L'écart remet en question la méthodologie
+The findings should be interpreted with due caution|Les résultats doivent être interprétés avec toute la prudence nécessaire
+The decision may set an undesirable precedent|La décision pourrait créer un précédent indésirable
+We need to reconcile conflicting priorities|Nous devons concilier des priorités contradictoires
+The benefits are potentially overstated|Les avantages sont potentiellement surestimés
+This approach is not without drawbacks|Cette approche n'est pas sans inconvénients
+The recommendation is contingent upon further verification|La recommandation est subordonnée à une vérification supplémentaire
+The policy needs to withstand scrutiny|La politique doit résister à un examen approfondi
+`);
+vocab("C2","Cultural nuance abroad","Voyage","🌐","Gérer un échange culturel délicat",`
+I hope I haven't inadvertently caused offence|J'espère ne pas avoir involontairement offensé quelqu'un|I hope I have not inadvertently caused offense
+I wouldn't presume to speak on their behalf|Je ne prétendrais pas parler en leur nom|I would not presume to speak on their behalf
+I may have misunderstood the convention|J'ai peut-être mal compris l'usage
+I appreciate the distinction|Je comprends la distinction
+Please accept my sincere apologies|Veuillez accepter mes sincères excuses
+I meant no disrespect|Je ne voulais manquer de respect à personne
+The custom is deeply rooted in local tradition|La coutume est profondément ancrée dans la tradition locale
+We should be mindful of cultural sensitivities|Nous devons tenir compte des sensibilités culturelles
+The remark may have been misconstrued|La remarque a peut-être été mal interprétée
+I would not wish to overstep the mark|Je ne voudrais pas dépasser les limites
+`);
+grammar("A1","There is / There are","Décrire ce qui se trouve quelque part","There is + singulier ; there are + pluriel. En question, is/are précède there. Dans la négation, there isn't / there aren't.",`
+___ a book on the table.|There is|There are|There am|Book est singulier.
+___ two chairs in the room.|There are|There is|There be|Two chairs est pluriel.
+___ there a bus stop nearby?|Is|Are|Am|A bus stop est singulier.
+There ___ no windows.|are|is|am|Windows est pluriel.
+There ___ a cat in the garden.|is|are|be|A cat est singulier.
+___ there any shops here?|Are|Is|Am|Shops est pluriel.
+There ___ any milk left.|isn't|aren't|don't|Milk est indénombrable, donc singulier.
+There ___ five people in the car.|are|is|has|Five people est pluriel.
+`);
+grammar("A1","Questions & short answers","Poser des questions simples","Who = qui ; where = où ; when = quand ; what = quoi ; why = pourquoi ; how = comment. Au présent simple : mot interrogatif + do/does + sujet + verbe.",`
+___ do you live? — In Paris.|Where|Who|When|Where interroge le lieu.
+___ is your name? — Emma.|What|Why|When|What interroge l'identité ici.
+___ do you get up? — At seven.|When|Who|Where|When interroge le moment.
+___ is that woman? — My sister.|Who|How|When|Who interroge la personne.
+___ are you sad? — I'm tired.|Why|Where|What|Why demande la raison.
+___ does he go to work? — By bus.|How|Who|Why|How demande le moyen.
+Do you like tea? — Yes, I ___.|do|am|does|Réponse courte avec do.
+Is he French? — No, he ___.|isn't|doesn't|don't|Réponse courte avec be.
+`);
+grammar("A2","Countable & uncountable","Much, many, some et any","Many + pluriel dénombrable ; much + indénombrable. Some dans une affirmation ou une proposition/offre ; any dans la plupart des négations et questions neutres.",`
+How ___ apples do we need?|many|much|any|Apples est dénombrable.
+How ___ water is left?|much|many|few|Water est indénombrable.
+There isn't ___ sugar.|any|many|few|Any dans la négation.
+Would you like ___ tea?|some|many|few|Some dans une offre.
+We have ___ problems to solve.|many|much|a little|Problems est dénombrable.
+I need ___ information.|some|a few|many|Information est indénombrable.
+There are a ___ chairs left.|few|little|much|A few + pluriel.
+We have a ___ time before the train.|little|few|many|A little + indénombrable.
+`);
+grammar("A2","Adverbs of frequency","Parler de la fréquence","Always, usually, often, sometimes, rarely, never se placent généralement avant le verbe principal mais après be. Every day est une expression de fréquence souvent en fin de phrase.",`
+She ___ drinks coffee in the morning.|usually|usual|usuales|Usually est un adverbe.
+He is ___ late.|often|oftens|ofter|Après le verbe be : he is often late.
+I ___ go to the gym on Mondays.|sometimes|sometime's|some time's|Sometimes = parfois.
+Which sentence is correct?|She never eats fish.|She eats never fish.|She never eat fish.|Never avant eats, avec -s.
+They are ___ at home on Sundays.|usually|usual|usuales|Usually après are.
+I go running every ___.|day|days|daily day|Every + singulier.
+Which word means « rarement »?|rarely|always|usually|Rarely = rarement.
+He ___ forgets his keys.|often|oftens|oftenly|Often est invariable.
+`);
+grammar("B1","Present perfect continuous","Parler d'une durée jusqu'au présent","Have/has been + -ing insiste sur l'activité ou sa durée. Le present perfect simple insiste souvent sur le résultat ou le nombre. Les verbes d'état comme know prennent généralement la forme simple.",`
+I've ___ working here for five years.|been|being|be|Have been + -ing.
+She has been ___ all morning.|studying|studied|study|Une activité prolongée : studying.
+I've ___ three reports today.|written|been write|writing|Le nombre de rapports achevés : written.
+How long have you ___ waiting?|been|be|being|Have you been waiting?
+I've ___ him since childhood.|known|been knowing|know|Know est un verbe d'état.
+It has ___ raining for hours.|been|being|be|Has been raining.
+They have been ___ on a new project.|working|worked|work|Been working.
+He has ___ the door, so we can enter now.|unlocked|been unlock|unlock|Résultat actuel achevé : unlocked.
+`);
+grammar("B1","Relative clauses","Relier des idées avec who, which, that","Who pour une personne, which pour une chose. That peut remplacer who/which dans une relative déterminative sans virgules. Une relative explicative entre virgules n'accepte pas that.",`
+The woman ___ works here is my sister.|who|where|when|Who reprend une personne.
+This is the tool ___ we use every day.|which|who|where|Which reprend une chose.
+The town ___ I grew up is small.|where|who|which it|Where reprend un lieu.
+My car, ___ is ten years old, still works.|which|that|who|Entre virgules, which et non that.
+The man ___ bag was stolen called the police.|whose|who|which|Whose indique la possession.
+Is this the restaurant ___ you mentioned?|that|who|where it|That reprend restaurant.
+The day ___ we met was sunny.|when|who|whose|When reprend un moment.
+My sister, ___ lives in Lyon, is a nurse.|who|that|which|Une relative explicative sur une personne : who.
+`);
+grammar("B2","Third & mixed conditionals","Exprimer le passé irréel et ses conséquences","Third conditional : if + had + participe passé, would have + participe passé. Mixed : if + had + participe passé, would + base pour une conséquence actuelle.",`
+If we had left earlier, we ___ the train.|would have caught|would catch yesterday|will have caught|Conséquence irréelle passée.
+If she ___ the report, she would have known.|had read|has read|would read|Après if : past perfect.
+If I had studied abroad, I ___ more confident now.|would be|would have been yesterday|will be|Conséquence actuelle d'une condition passée.
+If they had called, we ___ them.|would have helped|will help|would helped|Would have + participe passé.
+I wouldn't have missed it if I ___ the reminder.|had seen|would see|saw now|If + had seen.
+If he had saved the file, he ___ it now.|would have|will have|would had|Conséquence présente (posséder le fichier).
+Had we known, we ___ sooner.|would have acted|will act|would acted|Had we known = if we had known.
+If you had told me, I ___ a different decision.|would have made|would made|had make|Third conditional.
+`);
+grammar("B2","Gerunds & infinitives","Choisir entre -ing et to + verbe","Enjoy, avoid, suggest + -ing. Decide, hope, agree + to-infinitif. Stop doing = cesser ; stop to do = s'arrêter pour faire. Remember doing = se souvenir ; remember to do = penser à faire.",`
+She enjoys ___ books.|reading|to read|read|Enjoy + -ing.
+We decided ___ earlier.|to leave|leaving|leave|Decide + to-infinitif.
+He suggested ___ a break.|taking|to take|take|Suggest + -ing.
+Please remember ___ the door.|to lock|lock|locked|Remember to do : penser à faire.
+I stopped ___ because it was bad for me.|smoking|to smoke|smoke|Stop doing : cesser une activité.
+We stopped ___ some lunch on the journey.|to have|have|had|Stop to do : s'arrêter pour faire.
+They agreed ___ the proposal.|to review|reviewing|review|Agree + to-infinitif.
+Avoid ___ unnecessary risks.|taking|to take|take|Avoid + -ing.
+`);
+grammar("C1","Negative inversion","Inversion après un élément négatif","Après never, rarely, hardly, not until, under no circumstances en tête de phrase, on inverse auxiliaire et sujet. Sans auxiliaire au présent/passé simple, on ajoute do/does/did.",`
+Never ___ such a complex issue before.|have I encountered|I have encountered|I encountered have|Never + auxiliaire + sujet.
+Rarely ___ such dedication.|do we see|we do see|we see do|Rarely déclenche do + sujet.
+Not until the end ___ the truth.|did she discover|she discovered|she did discovered|Inversion après Not until.
+Under no circumstances ___ disclosed.|should the data be|the data should be|should be the data|Modal puis sujet.
+Hardly ___ the meeting begun when the alarm rang.|had|has|did|Hardly had ... when au passé.
+Little ___ how difficult it would be.|did they know|they did know|they knew do|Little en tête avec sens négatif déclenche l'inversion.
+Only after the check ___ proceed.|can we|we can|can proceed we|Only after introduit une condition restrictive.
+No sooner had we arrived ___ the rain started.|than|when|that|No sooner ... than.
+`);
+grammar("C1","Advanced modals","Déductions et hypothèses sur le passé","Must have + participe = déduction forte ; might have = possibilité ; can't have = impossibilité déduite ; should have = regret/conseil rétrospectif ; needn't have = action faite mais inutile.",`
+The lights are off. They ___ left.|must have|must to have|must had|Déduction forte concernant le passé.
+She ___ forgotten the appointment; I'm not sure.|might have|must to|might had|Might have exprime une possibilité.
+He ___ been there: he was in another country.|can't have|must have|should to have|Déduction d'impossibilité.
+We ___ checked the figures beforehand; that was a mistake.|should have|should to|should had|Conseil rétrospectif.
+You ___ bought milk; we already had some.|needn't have|must have|needn't to|Achat fait mais inutile.
+The email ___ been sent to the wrong address.|may have|may had|may to have|May have + participe.
+They ___ finished by now, but I have no confirmation.|could have|could had|could to|Possibilité passée.
+I wish I had asked. I ___ have been more careful.|should|must to|had to have|Should have been : regret.
+`);
+grammar("C2","Subjunctive & irrealis","Manipuler les constructions formelles","Après recommend, insist, essential en anglais formel, la base verbale sans -s est possible (mandative subjunctive). Were s'utilise dans l'irréel soutenu. It is time + past simple marque une action attendue.",`
+It is essential that every applicant ___ present.|be|is being to|were to be yesterday|Subjonctif mandatif : be.
+The committee recommended that the proposal ___ revised.|be|is to yesterday|was revise|Recommend that + be.
+I would rather you ___ this confidential.|kept|keeped|will keep|Would rather + sujet + passé pour une préférence actuelle.
+Were the plan ___ fail, we would reconsider.|to|for|in|Were ... to : condition hypothétique formelle.
+It is high time we ___ the process.|reviewed|will review|reviewed to|High time + prétérit.
+If only the decision ___ reversible.|were|will be|are|Were marque le souhait irréel.
+The chair insisted that the document ___ submitted immediately.|be|was submit|is being to|Mandative subjunctive à la voix passive.
+I wish the data ___ more reliable.|were|will be|are to|Wish + past pour une situation présente irréelle.
+`);
+grammar("C2","Ellipsis & emphasis","Alléger la phrase sans perdre la précision","So + auxiliaire + sujet confirme une affirmation ; neither + auxiliaire + sujet confirme une négation. Do/did emphatique + base. Les formes elliptiques évitent la répétition.",`
+She has completed the review, and so ___ I.|have|did|am|So have I reprend has completed.
+He didn't agree, and neither ___ we.|did|do|were|Neither did we reprend didn't agree.
+I ___ understand your concern, but I disagree.|do|am|have to have|Do emphatique avant understand.
+They promised to act, but failed ___.|to|doing|acted|To permet d'éviter de répéter act.
+She might attend; if ___, we will begin later.|so|such|that|If so = si c'est le cas.
+He was willing to help, ___ was his colleague.|as|so to|neither|As was his colleague : lui aussi.
+I would have objected, had I ___ informed.|been|be|being|Had I been informed = if I had been informed.
+I didn't enjoy the talk, but my colleague ___.|did|has|was|Did évite de répéter enjoyed the talk.
+`);
+reading("A1","My new job","Comprendre une présentation","Paul is twenty-five years old. He works in a small shop near his home. He starts work at nine and finishes at five. His colleague Sara helps him when he has a question. He likes his new job.",`
+How old is Paul?|Twenty-five|Fifteen|Thirty-five|Paul is twenty-five years old.
+Where does he work?|In a shop|In a school|In a hotel|He works in a small shop.
+When does he finish?|At five|At nine|At seven|He finishes at five.
+Who helps him?|Sara|His brother|His manager Tom|Sara helps him.
+`);
+reading("A2","A family celebration","Comprendre un récit passé","Last month, Maya organised a surprise party for her father. She invited twelve friends and prepared the food with her brother. They planned to eat outside, but it started raining. Everyone moved into the living room and had a wonderful evening.",`
+Who was the party for?|Maya's father|Maya's brother|Maya herself|For her father.
+How many friends were invited?|Twelve|Twenty|Two|Twelve = douze.
+Why did they move indoors?|It started raining|The food was cold|The guests left|It started raining.
+How was the evening?|Wonderful|Boring|Too short|They had a wonderful evening.
+`);
+reading("B1","A delayed delivery","Comprendre un incident logistique","On Monday, the purchasing team discovered that a shipment of packaging would not arrive until Wednesday. Production needed the packaging on Tuesday morning. Rather than immediately stopping the line, the logistics manager checked the stock at the second site and arranged a temporary transfer. He also contacted the supplier to confirm the new delivery date. The short-term solution worked, but the team agreed to review its minimum stock levels.",`
+What was the original problem?|Packaging would arrive late|The line needed no packaging|The second site was closed|The shipment was delayed.
+How did logistics avoid a stop?|Transferred stock from another site|Bought a new machine|Cancelled production permanently|A temporary transfer solved the shortage.
+What did the manager ask the supplier?|To confirm the delivery date|To change the product design|To close the warehouse|He contacted the supplier to confirm the new date.
+What will the team review?|Minimum stock levels|Employee wages|Travel policy|They agreed to review minimum stock levels.
+`);
+reading("B2","The trial period","Distinguer fait et interprétation","A company tested a four-day working week in one department. Initial results showed higher employee satisfaction and no significant fall in output. However, the trial took place during a relatively quiet period, and several managers argued that the results might not apply during peak demand. The company therefore extended the trial by three months rather than implementing the policy throughout the organisation.",`
+What did the initial data indicate?|Satisfaction rose and output remained broadly stable|Output fell dramatically|All employees resigned|No significant fall means broadly stable.
+What concern was raised?|The quiet period might make results unrepresentative|The trial had too many departments|Satisfaction was never measured|Managers questioned applicability during peak demand.
+What did the company decide?|Extend the trial|Introduce the policy everywhere immediately|Abandon the policy|It extended the trial by three months.
+What best describes the decision?|Cautious and evidence-based|Final rejection|Purely symbolic|The company sought more evidence before wider rollout.
+`);
+reading("C1","Interpreting evidence","Repérer les réserves et les implications","The report attributed a reduction in customer complaints to the introduction of a new monitoring system. While the correlation was striking, the authors acknowledged that the product range had also been simplified during the same period. Furthermore, the baseline data excluded several months of unusually high demand. A subsequent review suggested that the system may have contributed to the improvement, but that the magnitude of its independent effect remained unclear.",`
+What does the report initially claim?|The monitoring system reduced complaints|Demand never changed|Product simplification had no impact|The report attributes the reduction to monitoring.
+What weakens the causal claim?|Other changes occurred simultaneously|The system was never introduced|The number of complaints increased|The simplified range is a confounding factor.
+What was unusual about the baseline?|It excluded several high-demand months|It used customer surveys only|It included no complaint data at all|The baseline excluded high-demand months.
+What is the review's conclusion?|The system may help, but its own effect is unclear|The system has no effect whatsoever|The effect is precisely quantified|May have contributed expresses caution.
+`);
+reading("C1","Public consultation","Comprendre un argument institutionnel","A city council invited residents to comment on a plan to pedestrianise the historic centre. Although a majority of respondents favoured the proposal, local retailers expressed concerns about access for deliveries. Rather than treating the consultation as a binding vote, the council commissioned a traffic study and proposed limited delivery windows. The revised scheme sought to accommodate competing interests without abandoning its principal objective.",`
+What did most respondents favour?|Pedestrianising the centre|Removing all local shops|Extending delivery hours overnight|A majority favoured the proposal.
+What did retailers worry about?|Access for deliveries|The colour of road signs|The length of the consultation|Delivery access was their concern.
+Why was a traffic study commissioned?|To inform a revision that addressed concerns|To replace the consultation with a binding vote|To abandon the plan|The council sought more evidence and a compromise.
+What does the revised scheme attempt?|Balance competing interests|Give every group exactly what it wants|Remove the principal objective|Accommodate competing interests without abandoning the aim.
+`);
+reading("C2","An elegant but fragile metric","Analyser présupposés et rhétorique","A logistics director praised a new performance indicator for its apparent simplicity: every order could be classified as either on time or late. Yet the metric obscured a distinction between delays attributable to the warehouse and those caused by changes in customer requirements. By presenting a single figure as a neutral account of operational performance, the indicator risked tacitly allocating blame. The problem was not that measurement was inherently misleading, but that the choices embedded in the measurement had been rendered invisible.",`
+What is the central criticism?|The metric conceals choices that shape how blame is assigned|Timeliness cannot be measured at all|The director openly blamed customers|The final sentence highlights invisible choices.
+What does apparent simplicity imply?|The simplicity may be deceptive|The metric is impossible to calculate|The data are necessarily fabricated|Apparent signals a contrast between appearance and reality.
+Why is the distinction between delay causes important?|It changes who can reasonably be held responsible|It eliminates the need for any indicator|It guarantees every order is late|A warehouse and a customer may cause different delays.
+What stance does the author take toward measurement?|Critical of hidden assumptions, not measurement itself|Categorically opposed to all measurement|Unreservedly supportive|The text explicitly rejects a blanket condemnation.
+`);
+reading("C2","The limits of consensus","Comprendre une position implicite","The committee's communiqué announced that a unanimous decision had been reached after extensive deliberation. Privately, however, several participants regarded the final wording as sufficiently ambiguous to accommodate incompatible interpretations. The agreement was therefore less a resolution of the dispute than a means of postponing it. This did not render the exercise futile: a temporary truce might create space for a more substantive settlement. It did, however, qualify the triumphant account offered in the communiqué.",`
+What does the author imply about unanimity?|It may mask unresolved disagreement|It proves all participants share the same interpretation|It was fabricated without any meeting|The wording accommodated incompatible interpretations.
+What is the function of the temporary truce?|To create room for a later settlement|To permanently settle every issue|To prevent further discussion|It might create space for a more substantive settlement.
+How does the author assess the exercise?|Useful but its success is overstated|Completely pointless|Entirely successful in all respects|The exercise isn't futile, but the account needs qualification.
+What does qualify mean in the final sentence?|Limit or moderate the claim|Award a professional credential|Prove the account false in every respect|To qualify a claim is to restrict its scope.
+`);
+function dialogue(level,title,desc,transcript,lines){
+ const questions=lines.trim().split("\n").map(row=>{let [q,a,b,c,exp]=row.split("|");return {q,correct:a,options:[a,b,c],exp,type:"Écoute le dialogue",audio:transcript,transcript}});
+ DATA.push({level,title,cat:"Écoute",icon:"♫",desc,questions,kind:"dialogue"});
+}
+dialogue("A1","A coffee, please","Écouter une commande au café","Good morning! What would you like? I'd like a coffee and a sandwich, please. That will be six pounds. Here you are. Thank you!",`
+What does the customer order?|A coffee and a sandwich|A cup of tea|A glass of milk|Le client commande un café et un sandwich.
+How much does it cost?|Six pounds|Three pounds|Ten pounds|Six pounds = six livres.
+When does this happen?|In the morning|At midnight|In the evening|Good morning est une salutation matinale.
+`);
+dialogue("A2","A new appointment","Comprendre une prise de rendez-vous","Hello, I'd like to change my appointment on Tuesday. Of course. Are you free on Thursday at half past two? Unfortunately, I'm working until three. How about Friday at ten? That's perfect. Thank you very much.",`
+Which appointment is being changed?|Tuesday|Friday|Sunday|Le rendez-vous d'origine est mardi.
+Why is Thursday at 2:30 unsuitable?|The caller is working until three|The office is closed|The caller is travelling abroad|Working until three = travailler jusqu'à trois heures.
+When is the new appointment?|Friday at ten|Thursday at two|Tuesday at ten|Friday at ten.
+`);
+dialogue("B1","The supplier call","Comprendre un appel fournisseur","Hi, this is Alex from the logistics team. We expected the packaging to arrive yesterday. I'm sorry about that. There was a problem with the transport company. Can you confirm a new delivery date? We're arranging a truck for tomorrow morning. Fine, but please send us a written confirmation today.",`
+What was expected yesterday?|Packaging|A new employee|A payment|The packaging was expected yesterday.
+What caused the delay?|A transport problem|A quality issue|A broken machine at the customer|There was a problem with the transport company.
+What does Alex request today?|Written confirmation|A new price list|A truck immediately|Please send us a written confirmation today.
+`);
+dialogue("B2","A change of plan","Suivre un échange en réunion","The trial results are encouraging, but I'm concerned that we've only tested the process during the morning shift. That's a fair point. What would you suggest? I'd run another trial on the afternoon shift before we commit to the investment. Agreed. Let's collect comparable data and review it next Friday.",`
+What is the concern?|Only the morning shift was tested|The process has no benefits|The investment has already been made|Only the morning shift was tested.
+What alternative is suggested?|A trial on the afternoon shift|Stopping all production|Approving the investment without more data|Run another trial.
+When will the results be reviewed?|Next Friday|Tomorrow morning|In six months|Review it next Friday.
+`);
+dialogue("C1","The review discussion","Repérer les réserves et nuances à l'oral","On the face of it, the new layout appears to have improved productivity considerably. Granted, but we need to bear in mind that demand was unusually low during the trial. Are you suggesting the figures are unreliable? Not necessarily. I'd simply be reluctant to extrapolate from such a narrow sample. In that case, let's extend the trial before drawing any definitive conclusions.",`
+What does the first speaker suggest?|The layout seems to improve productivity|The layout definitely failed|Demand was unusually high|On the face of it signals an initial impression.
+What is the second speaker's concern?|The sample is too narrow|All figures are deliberately false|The new layout was never tested|The speaker hesitates to extrapolate.
+What is agreed?|Extend the trial before final conclusions|Discard all data|Declare the improvement permanent|They decide to extend the trial.
+`);
+dialogue("C2","A qualified endorsement","Détecter la critique indirecte","I'm not altogether opposed to the proposal. In fact, certain aspects strike me as rather promising. What gives me pause is the extent to which its viability depends on assumptions that have yet to be substantiated. So you'd advocate proceeding with caution? Precisely. I'd endorse a limited pilot, provided that we establish clear criteria for abandoning it should the underlying assumptions fail.",`
+How does the speaker view the proposal?|Promising but dependent on unverified assumptions|Entirely unacceptable under any conditions|Certain to succeed|Not altogether opposed is a qualified endorsement.
+What does give me pause imply?|Cause hesitation|Cause enthusiasm|Cause physical pain|The expression means to make someone hesitate.
+Under what condition is the pilot supported?|Clear criteria for abandoning it are set|The project cannot be stopped|The assumptions are never tested|Provided that introduces the condition.
+`);
+DATA.forEach((l,i)=>l.id="L"+(i+1));
+// Explicit V1 alternatives; IDs and original model answers stay stable.
+const oldAlternatives={
+ L1:{0:"Hi",3:"I'm Emma~I am Emma",4:"Pleased to meet you",6:"I am fine, thank you~I'm good, thanks",7:"See you tomorrow"},
+ L5:{1:"A mug of tea",3:"I would like a sandwich",4:"How much does it cost?",6:"Could I pay by card?"},
+ L8:{0:"Go straight",1:"Turn left at the corner",4:"How far away is it?",6:"I think I am lost"},
+ L11:{5:"Can I check in early?",8:"What time do we have to check out?",9:"Can you call a taxi?"},
+ L16:{1:"Can you send me the report?",2:"I am working on it",3:"Let us schedule a meeting",4:"I will get back to you",7:"Can you clarify this point?"},
+ L19:{1:"Inventory shortage",7:"Forklift",8:"We need to reduce the stock",9:"The shipment is ready"},
+ L24:{0:"We need to find common ground",1:"Could you explain that further?",5:"Let us weigh up the alternatives",9:"Let us agree on the next steps"}
+};
+for(const [id,pairs] of Object.entries(oldAlternatives)){const l=DATA.find(a=>a.id===id);if(l?.kind==="vocab")for(const [i,alt] of Object.entries(pairs))if(l.pairs[i])l.pairs[i][2]=alt}
+grammar("B1","Irregular verbs in the past","Mémoriser les formes du passé","Base → past simple → participe passé. Les trois formes ne sont pas forcément identiques. Après did, reviens à la base ; après have/has/had, utilise le participe passé.",`
+I ___ the report last night.|wrote|written|write|Write → wrote → written.
+We have ___ the supplier twice.|called|call|calling|Call est régulier : called.
+She ___ the train yesterday.|took|taken|take|Take → took → taken.
+They have ___ their decision.|made|make|making|Make → made → made.
+He ___ the answer immediately.|knew|known|know|Know → knew → known.
+I have never ___ there.|been|was|be|Be → was/were → been.
+Did you ___ the file?|send|sent|sending|Did + base verbale.
+The machine has ___ running.|stopped|stop|stopping|Present perfect : has stopped.
+`);
+grammar("B2","Future perfect & future continuous","Se projeter à un moment futur","Will have + participe passé : action achevée avant une échéance future. Will be + -ing : action en cours à un moment futur.",`
+By Friday, we ___ the project.|will have finished|will finishing|have finish|Action achevée avant vendredi.
+This time tomorrow, I ___ to London.|will be flying|will have fly|am fly|Action en cours à une heure future.
+By the end of the month, we ___ all the stock.|will have checked|will check by yesterday|will checking|Résultat avant l'échéance.
+At ten tomorrow, they ___ the new process.|will be testing|will test yesterday|will have test|Action en cours à dix heures.
+By next June, she will have ___ ten years here.|worked|work|working|Will have + participe passé.
+Please don't call at noon. I ___ lunch.|will be having|will have had yesterday|will having|Action en cours à midi.
+Will you have ___ the report by then?|sent|send|sending|Will have + participe passé.
+By the time you arrive, we ___ the equipment.|will have installed|will install yesterday|will installing|Achèvement avant l'arrivée.
+`);
+grammar("C1","Participle clauses","Condenser des propositions","Une proposition participiale partage normalement son sujet avec la proposition principale. -ing : action simultanée ou cause ; having + participe : action achevée avant ; participe passé : sens passif.",`
+___ the report, she sent it to her manager.|Having completed|Having complete|Completed having|Action antérieure achevée.
+___ by the feedback, they revised the proposal.|Encouraged|Encourage|Having encourage|Sens passif : ils ont été encouragés.
+___ the risks, we decided not to proceed.|Knowing|Known us|To knowing|Knowing exprime ici la cause.
+___ the equipment, he recorded the results.|Having tested|Having test|Test having|Test effectué avant l'enregistrement.
+___ in 2010, the building has since been renovated.|Built|Building by|Having build|Built : le bâtiment a été construit.
+___ for an answer, she checked her inbox.|Waiting|Waited she|Having wait|Action simultanée : elle attendait.
+___ all the data, the team reached a conclusion.|Having analysed|Having analyse|Analysed having|Analyse achevée avant la conclusion.
+___ carefully, the document revealed several errors.|Read|Reading it was|Having reading|Read au participe passé : document lu.
+`);
+DATA.forEach((l,i)=>l.id="L"+(i+1));
+// Mini-cours : contrastes et pièges fréquents.
+const lessonsNotes={
+ L2:["I am tired / I have a car.","Be décrit un état ou une identité. Have exprime notamment une possession.","En anglais, la faim s'exprime avec be : « I am hungry », et non « I have hunger »."],
+ L4:["He works every day / Does he work every day?","Le -s n'apparaît qu'à l'affirmatif avec he, she, it ; does le porte dans les questions.","Évite « Does he works? »."],
+ L6:["An hour / a university.","On écoute le premier son, pas la première lettre : hour commence par un son voyelle, university par /y/.","The s'emploie lorsque l'objet est identifiable par les interlocuteurs."],
+ L9:["We went yesterday / Did we go yesterday?","L'événement est terminé et situé dans le passé. Did porte déjà le passé.","Évite « Did you went? »."],
+ L10:["I usually work here / I'm working from home today.","Le simple décrit une habitude ; le continu décrit une situation temporaire ou une action en cours.","N'oublie pas am, is, are avant -ing."],
+ L12:["Look at the clouds: it's going to rain. / I'll answer the phone.","Going to signale souvent une intention ou un indice. Will convient particulièrement à la décision immédiate.","Les deux formes peuvent être possibles selon le point de vue du locuteur."],
+ L13:["Faster than / more reliable than / the best.","Than introduit le deuxième élément comparé ; the marque généralement le superlatif.","Évite more faster ou the most fastest."],
+ L15:["I visited London last year / I've visited London twice.","Un moment passé défini impose généralement le past simple. Le bilan d'expérience encore valable privilégie le present perfect.","Évite « I have seen him yesterday »."],
+ L17:["I was sleeping when the phone rang.","Le continu plante le décor ; le simple fait avancer le récit.","While accompagne souvent une action longue, mais ce n'est pas une règle absolue."],
+ L18:["If I have time, I'll help. / If I had time, I'd help.","Le premier exemple est une possibilité réelle. Le deuxième imagine une situation différente.","Après if, évite will ou would dans ces structures ordinaires."],
+ L20:["You mustn't enter. / You don't have to enter.","La première phrase interdit d'entrer. La seconde signifie que tu n'es pas obligé d'entrer.","Les modaux can, should, must ne sont pas suivis de to."],
+ L22:["When I arrived, he had left.","Le départ précède l'arrivée : had left. Had been working insiste plutôt sur l'activité préalable.","Ne confonds pas had + participe passé avec was/were + -ing."],
+ L23:["The team checks the parts. / The parts are checked by the team.","Dans la voix passive, l'objet de l'actif devient sujet. Le temps est porté par be.","Attention aux accords : the part is checked, the parts are checked."],
+ L25:["She asked where I lived. / She asked if I was ready.","Les questions rapportées gardent l'ordre déclaratif. Les yes/no questions utilisent if ou whether.","Le recul du temps est fréquent, mais peut être évité si le fait reste vrai."],
+ L26:["Although it rained, we worked. / Despite the rain, we worked.","Although introduit une proposition complète ; despite introduit un groupe nominal ou un gérondif.","However n'est pas un équivalent syntaxique direct de although."]
+};
+for(const l of DATA){if(l.kind==="grammar"&&!lessonsNotes[l.id]){
+ const title=l.title;
+ const custom={
+ "There is / There are":["There is a chair / There are two chairs.","Utilise le singulier pour les noms indénombrables : there is some water.","Ne confonds pas there is (il y a) et it is (c'est)."],
+ "Questions & short answers":["Where does she live? / She lives in Lyon.","Une question en does garde le verbe principal à la base.","Who peut être sujet : Who lives here? sans do."],
+ "Countable & uncountable":["Many bottles, much water, a little time, a few chairs.","Un pluriel dénombrable accepte un nombre ; un indénombrable se mesure autrement.","Information, advice et furniture sont généralement indénombrables en anglais."],
+ "Adverbs of frequency":["She often travels / She is often late.","Un adverbe de fréquence indique à quelle régularité se produit l'action.","Never est déjà négatif : ne lui ajoute pas don't dans la construction standard."],
+ "Present perfect continuous":["I've been reading for an hour / I've read three chapters.","Been reading insiste sur l'activité ; read sur ce qui a été accompli.","Know est généralement un verbe d'état : I've known him for years."],
+ "Relative clauses":["The colleague who helped me / My colleague, who helped me, is here.","Sans virgules, la relative identifie le référent ; avec virgules, elle ajoute un détail.","That ne remplace pas which ou who dans une relative explicative avec virgules."],
+ "Third & mixed conditionals":["If I had left earlier, I would have arrived on time. / If I had studied, I would know the answer now.","La première conséquence est passée ; la seconde concerne le présent.","Would have n'est pas normalement dans la proposition if."],
+ "Gerunds & infinitives":["I stopped smoking / I stopped to smoke.","La première phrase signifie que j'ai arrêté de fumer. La seconde : je me suis arrêté pour fumer.","Certains verbes changent complètement de sens selon la forme."],
+ "Negative inversion":["Never have I seen that. / I have never seen that.","L'inversion est une construction emphatique, fréquente dans un registre soutenu.","Le sujet suit l'auxiliaire, pas nécessairement le verbe principal."],
+ "Advanced modals":["You needn't have waited / You didn't need to wait.","Needn't have suggère que l'action a eu lieu et était inutile. Didn't need to ne dit pas nécessairement si elle a eu lieu.","Must have n'exprime pas une obligation passée : c'est souvent une déduction."],
+ "Subjunctive & irrealis":["They insist that he be present / They insist that he should be present.","Les deux formulations peuvent être possibles, la seconde est courante en anglais britannique.","Le subjonctif mandatif emploie la base « he be », sans terminaison de troisième personne."],
+ "Ellipsis & emphasis":["I do agree / I agree.","Do emphatique renforce l'affirmation, sans modifier la base verbale.","Une ellipse n'est naturelle que si le contexte permet de comprendre l'élément omis."],
+ "Irregular verbs in the past":["I took a photo / I have taken a photo.","Apprends les formes en groupe : go/went/gone, see/saw/seen, write/wrote/written.","Après have/has, ne prends pas automatiquement le past simple."],
+ "Future perfect & future continuous":["By six, I'll have finished. / At six, I'll be working.","By indique une limite à laquelle le résultat sera atteint ; at peut situer une action encore en cours.","Will have doit être suivi d'un participe passé."],
+ "Participle clauses":["Having checked the stock, we placed an order.","La proposition participiale rend une phrase plus compacte. Son sujet implicite est we ici.","Évite un participe qui semble décrire le mauvais sujet : « Walking to work, the rain started »."]
+ };
+ if(custom[title])lessonsNotes[l.id]=custom[title];
+}}
+for(const l of DATA)if(lessonsNotes[l.id])l.notes=lessonsNotes[l.id];
+const tenseTitles=new Set(["To be & to have","Present simple","Past simple","Present continuous","Future plans","Past simple vs Present perfect","Past continuous","Conditionals","Past perfect","Present perfect continuous","Third & mixed conditionals","Advanced modals","Subjunctive & irrealis","Irregular verbs in the past","Future perfect & future continuous","Participle clauses"]);
+for(const l of DATA)if(tenseTitles.has(l.title))l.tense=true;
+
+const KEY="englishTrainerBB_v1",cats=[["Vocabulaire","Aa","#e8e5ff"],["Grammaire","✦","#fde9d7"],["Conjugaison","⏱","#fff2cf"],["Écoute","♫","#d9f4ed"],["Lecture","▤","#e3edff"],["Expression","✎","#fde7f1"],["Professionnel","💼","#e9e9ff"],["Voyage","✈","#dff3fa"]];
 const navs=[["home","⌂","Accueil"],["learn","▤","Apprendre"],["review","↻","Réviser"],["stats","▥","Progrès"],["profile","◉","Profil"]];
 const main=document.getElementById("main"),nav=document.getElementById("nav"),modal=document.getElementById("modal");
 const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -311,7 +888,7 @@ function render(){const u=p();document.getElementById("userBtn").innerHTML=u?'<s
  ({home,learn,review,stats,profile,intro,quiz,result,dictionary}[page]||home)();
 }
 const shortLevel=l=>LEVEL_DESC[LEVELS.indexOf(l)];
-function onboard(){main.innerHTML='<div class="onboarding"><div class="intro"><span class="eyebrow">WELCOME!</span><h1>Un peu chaque jour.<br>De grands progrès.</h1><p>Ton anglais, à ton rythme.</p></div><div class="panel"><h2>'+(p()?"Nouveau profil":"Faisons connaissance")+'</h2><form id="createForm"><label class="field">Ton prénom<input id="name" maxlength="40" placeholder="Ex. Bryan" required autocomplete="given-name"></label><label class="field">Niveau actuel<select id="newLevel">'+LEVELS.map(l=>'<option '+(l==="B1"?"selected":"")+' value="'+l+'">'+l+' · '+shortLevel(l)+(l==="C1"||l==="C2"?" (contenu à venir)":"")+'</option>').join("")+'</select></label><p class="legend">Tu pourras passer un test de positionnement après la création.</p><div class="split"><label class="field">Objectif / jour<select id="goal">'+[5,10,15,20,30].map(m=>'<option '+(m===15?"selected":"")+'>'+m+'</option>').join("")+'</select></label><label class="field">Accent<select id="accent"><option value="en-GB">🇬🇧 UK</option><option value="en-US">🇺🇸 US</option></select></label></div><button class="primary full" type="submit">Let’s go! →</button></form>'+(p()?'<button class="secondary full" style="margin-top:10px" onclick="go(\'profile\')">Annuler</button>':'')+'</div></div>';document.getElementById("createForm").onsubmit=e=>{e.preventDefault();create(document.getElementById("name").value,document.getElementById("newLevel").value,document.getElementById("goal").value,document.getElementById("accent").value)}}
+function onboard(){main.innerHTML='<div class="onboarding"><div class="intro"><span class="eyebrow">WELCOME!</span><h1>Un peu chaque jour.<br>De grands progrès.</h1><p>Ton anglais, à ton rythme.</p></div><div class="panel"><h2>'+(p()?"Nouveau profil":"Faisons connaissance")+'</h2><form id="createForm"><label class="field">Ton prénom<input id="name" maxlength="40" placeholder="Ex. Bryan" required autocomplete="given-name"></label><label class="field">Niveau actuel<select id="newLevel">'+LEVELS.map(l=>'<option '+(l==="B1"?"selected":"")+' value="'+l+'">'+l+' · '+shortLevel(l)+'</option>').join("")+'</select></label><p class="legend">Tu pourras passer un test de positionnement après la création.</p><div class="split"><label class="field">Objectif / jour<select id="goal">'+[5,10,15,20,30].map(m=>'<option '+(m===15?"selected":"")+'>'+m+'</option>').join("")+'</select></label><label class="field">Accent<select id="accent"><option value="en-GB">🇬🇧 UK</option><option value="en-US">🇺🇸 US</option></select></label></div><button class="primary full" type="submit">Let’s go! →</button></form>'+(p()?'<button class="secondary full" style="margin-top:10px" onclick="go(\'profile\')">Annuler</button>':'')+'</div></div>';document.getElementById("createForm").onsubmit=e=>{e.preventDefault();create(document.getElementById("name").value,document.getElementById("newLevel").value,document.getElementById("goal").value,document.getElementById("accent").value)}}
 function done(l){return !!p().progress[l.id]?.passed}
 function recommended(){let ls=DATA.filter(l=>l.level===p().level);if(!ls.length)ls=DATA.filter(l=>l.level==="B2");return ls.find(l=>!done(l))||ls[0]}
 function daily(){return p().daily[today()]||{sec:0,correct:0,total:0}}
@@ -319,29 +896,55 @@ function streak(){let i=daily().total?0:-1,n=0;while(p().daily[dayAt(i)]?.total&
 function minutes(s){return Math.floor((s||0)/60)}
 function pct(n,d){return d?Math.round(n/d*100):0}
 function statBox(symbol,value,label){return '<div class="stat"><span class="symbol">'+symbol+'</span><div class="value">'+value+'</div><small>'+label+'</small></div>'}
-function tileHTML(c){return '<button class="tile" onclick="openCategory(\''+c[0]+'\')"><span class="ico" style="--t:'+c[2]+'">'+c[1]+'</span><span class="arrow">›</span><b>'+c[0]+'</b><small>'+({"Vocabulaire":"Mots & phrases","Grammaire":"Temps & structures","Écoute":"Entraîne ton oreille","Lecture":"Textes & questions","Expression":"Écoute, répète, écris","Professionnel":"Anglais au travail","Voyage":"Situations utiles"}[c[0]])+'</small></button>'}
+function tileHTML(c){return '<button class="tile" onclick="openCategory(\''+c[0]+'\')"><span class="ico" style="--t:'+c[2]+'">'+c[1]+'</span><span class="arrow">›</span><b>'+c[0]+'</b><small>'+({"Vocabulaire":"Mots & phrases","Grammaire":"Règles & structures","Conjugaison":"Temps & verbes","Écoute":"Entraîne ton oreille","Lecture":"Textes & questions","Expression":"Écoute, répète, écris","Professionnel":"Anglais au travail","Voyage":"Situations utiles"}[c[0]])+'</small></button>'}
 function home(){let u=p(),l=recommended(),d=daily(),percent=Math.min(100,pct(d.sec,u.goal*60)),errors=Object.keys(u.errors).length;main.innerHTML='<div class="row"><div><div class="eyebrow" style="color:#6251d0">TON ESPACE</div><h1>Hello, '+esc(u.name)+'! <span style="font-size:.77em">👋</span></h1><p class="subtitle">Ready for your next English lesson?</p></div><span class="pill">'+u.level+'</span></div><div class="homegrid"><div><div class="hero"><div class="heroArt">Aa<span style="font-size:15px;position:absolute;bottom:9px;right:13px;letter-spacing:0">✦</span></div><div class="heroContent"><span class="eyebrow">À TOI DE JOUER · '+l.level+'</span><h2>'+esc(l.title)+'</h2><p>'+esc(l.desc)+'</p><button class="whiteBtn" onclick="openLesson(\''+l.id+'\')">Commencer →</button></div></div><div class="stats">'+statBox("🔥",streak(),"Jours de suite")+statBox("✦",u.xp,"Points XP")+statBox("✓",Object.values(u.progress).filter(v=>v.passed).length,"Leçons réussies")+'</div><div class="panel daily"><div class="ring" style="--pct:'+percent+'%"><b>'+percent+'%</b></div><div><h3>Objectif du jour</h3><p class="muted">'+minutes(d.sec)+' / '+u.goal+' min · '+d.total+' exercices</p><div class="progress" style="margin-top:9px"><i style="width:'+percent+'%"></i></div></div></div>'+(errors?'<button class="lesson" style="margin-top:16px" onclick="go(\'review\')"><span class="ico">↻</span><div class="grow"><b>Réviser mes erreurs</b><small>'+errors+' exercice'+(errors>1?'s':'')+' à retravailler</small></div><span class="arrow">›</span></button>':'')+'</div><div class="section"><div class="sectionhead"><h2>À toi de choisir</h2><button class="link" onclick="openCategory(\'Tout\')">Tout voir →</button></div><div class="tiles">'+cats.map(tileHTML).join("")+'</div></div></div><div class="section"><div class="sectionhead"><h2>Ton niveau</h2><button class="link" onclick="startPlacement()">Faire le test →</button></div><div class="panel"><div class="row"><div><h3>'+u.level+' · '+shortLevel(u.level)+'</h3><small>'+DATA.filter(a=>a.level===u.level&&done(a)).length+' / '+DATA.filter(a=>a.level===u.level).length+' leçons réussies</small></div><span class="pill">'+(DATA.some(a=>a.level===u.level)?"En cours":"À venir")+'</span></div><div class="progress" style="margin-top:13px"><i style="width:'+pct(DATA.filter(a=>a.level===u.level&&done(a)).length,DATA.filter(a=>a.level===u.level).length)+'%"></i></div></div></div>'}
 function openCategory(c){category=c;level=p().level;if(!DATA.some(l=>l.level===level))level="B2";go("learn")}
 function changeLevel(l){level=l;render()}
 function changeCat(c){category=c;render()}
-function matches(l,c){return c==="Tout"||l.cat===c||(["Écoute","Expression"].includes(c)&&l.kind==="vocab")}
-function learn(){let ls=DATA.filter(l=>l.level===level&&matches(l,category));main.innerHTML='<h1>Apprendre</h1><p class="subtitle">Choisis ton niveau et avance à ton rythme.</p><div class="chips">'+LEVELS.map(l=>'<button class="chip '+(l===level?"on":"")+'" onclick="changeLevel(\''+l+'\')">'+l+'</button>').join("")+'</div><div class="sectionhead"><h2>'+level+' · '+shortLevel(level)+'</h2><span class="pill">'+DATA.filter(l=>l.level===level&&done(l)).length+'/'+DATA.filter(l=>l.level===level).length+'</span></div><div class="chips">'+["Tout",...cats.map(c=>c[0])].map(c=>'<button class="chip '+(c===category?"on":"")+'" onclick="changeCat(\''+c+'\')">'+c+'</button>').join("")+'</div>'+(ls.length?'<div class="lessonlist">'+ls.map(l=>'<button class="lesson" onclick="openLesson(\''+l.id+'\',\''+category+'\')"><span class="ico">'+(category==="Écoute"?"♫":category==="Expression"?"✎":l.icon)+'</span><div class="grow"><b>'+esc(l.title)+'</b><small>'+esc(l.desc)+'</small></div>'+(done(l)?'<span class="pill ok">✓</span>':'<span class="arrow">›</span>')+'</button>').join("")+'</div>':'<div class="panel listEmpty"><div class="big">✦</div><h3>'+(["C1","C2"].includes(level)?"Ce niveau arrive bientôt":"Pas encore de leçon ici")+'</h3><p class="muted">Les niveaux A1 à B2 sont disponibles dans cette version.</p></div>')+'<button class="secondary full" style="margin-top:18px" onclick="go(\'dictionary\')">📖 Mon dictionnaire de leçons</button>'}
+function matches(l,c){return c==="Tout"||l.cat===c||(c==="Conjugaison"&&l.tense)||(["Écoute","Expression"].includes(c)&&l.kind==="vocab")}
+function learn(){let ls=DATA.filter(l=>l.level===level&&matches(l,category));main.innerHTML='<h1>Apprendre</h1><p class="subtitle">Choisis ton niveau et avance à ton rythme.</p><div class="chips">'+LEVELS.map(l=>'<button class="chip '+(l===level?"on":"")+'" onclick="changeLevel(\''+l+'\')">'+l+'</button>').join("")+'</div><div class="sectionhead"><h2>'+level+' · '+shortLevel(level)+'</h2><span class="pill">'+DATA.filter(l=>l.level===level&&done(l)).length+'/'+DATA.filter(l=>l.level===level).length+'</span></div><div class="chips">'+["Tout",...cats.map(c=>c[0])].map(c=>'<button class="chip '+(c===category?"on":"")+'" onclick="changeCat(\''+c+'\')">'+c+'</button>').join("")+'</div>'+(ls.length?'<div class="lessonlist">'+ls.map(l=>'<button class="lesson" onclick="openLesson(\''+l.id+'\',\''+category+'\')"><span class="ico">'+(category==="Écoute"?"♫":category==="Expression"?"✎":l.icon)+'</span><div class="grow"><b>'+esc(l.title)+'</b><small>'+esc(l.desc)+'</small></div>'+(done(l)?'<span class="pill ok">✓</span>':'<span class="arrow">›</span>')+'</button>').join("")+'</div>':'<div class="panel listEmpty"><div class="big">✦</div><h3>'+"Pas encore de leçon ici"+'</h3><p class="muted">Essaie une autre catégorie ou un autre niveau.</p></div>')+'<button class="secondary full" style="margin-top:18px" onclick="go(\'dictionary\')">📖 Mon dictionnaire de leçons</button>'}
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function bank(l,mode="Tout"){if(l.kind!=="vocab")return l.questions.map((q,i)=>({...q,id:l.id+"-"+i,lesson:l.id,skill:l.cat,level:l.level}));let list=[];l.pairs.forEach(([en,fr],i)=>{let others=shuffle(l.pairs.filter((_,k)=>i!==k)).slice(0,3);let base={lesson:l.id,level:l.level,exp:en+" = "+fr,en,fr};list.push({...base,id:l.id+"-v"+i,q:fr,correct:en,options:[en,...others.map(a=>a[0])],skill:"Vocabulaire",type:"Traduis en anglais"});list.push({...base,id:l.id+"-l"+i,q:"Que viens-tu d’entendre ?",correct:fr,options:[fr,...others.map(a=>a[1])],audio:en,skill:"Écoute",type:"Écoute puis traduis"});list.push({...base,id:l.id+"-e"+i,q:fr,correct:en,write:true,skill:"Expression",type:"Écris en anglais"});});if(mode==="Écoute")return list.filter(q=>q.audio);if(mode==="Expression")return list.filter(q=>q.write);return list}
-function selectQuestions(l,mode){let b=bank(l,mode);if(l.kind!=="vocab"||mode==="Écoute"||mode==="Expression")return shuffle(b);return shuffle(l.pairs.map((_,i)=>b[i*3+i%3]))}
+function bank(l,mode="Tout"){
+ if(l.kind!=="vocab")return l.questions.map((q,i)=>({...q,id:l.id+"-"+i,lesson:l.id,skill:l.cat,level:l.level}));
+ let list=[];l.pairs.forEach(([en,fr,alt],i)=>{
+  let others=shuffle(l.pairs.filter((_,k)=>i!==k)).slice(0,3);
+  let base={lesson:l.id,level:l.level,exp:en+" = "+fr,en,fr};
+  list.push({...base,id:l.id+"-v"+i,q:fr,correct:en,options:[en,...others.map(a=>a[0])],skill:"Vocabulaire",type:"Traduis en anglais"});
+  list.push({...base,id:l.id+"-l"+i,q:"Que viens-tu d’entendre ?",correct:fr,options:[fr,...others.map(a=>a[1])],audio:en,skill:"Écoute",type:"Écoute puis traduis"});
+  list.push({...base,id:l.id+"-e"+i,q:fr,correct:en,alternatives:alt?alt.split("~"):[],write:true,skill:"Expression",type:"Écris en anglais"});
+ });
+ if(mode==="Écoute")return list.filter(q=>q.audio);
+ if(mode==="Expression")return list.filter(q=>q.write);
+ if(mode==="Vocabulaire")return list.filter(q=>!q.audio&&!q.write);
+ return list;
+}
+function selectQuestions(l,mode){let b=bank(l,mode);if(l.kind!=="vocab"||["Écoute","Expression","Vocabulaire"].includes(mode))return shuffle(b);let offset=Math.floor(Math.random()*3);return shuffle(l.pairs.map((_,i)=>b[i*3+(i+offset)%3]))}
 function openLesson(id,mode="Tout"){let l=DATA.find(a=>a.id===id);if(!l)return;activeLesson={id,mode};go("intro")}
-function intro(){let l=DATA.find(a=>a.id===activeLesson?.id);if(!l){go("learn");return}let mode=activeLesson.mode;main.innerHTML='<div class="quiz"><button class="link" onclick="go(\'learn\')">← Retour aux leçons</button><div class="intro"><span class="eyebrow">'+l.level+' · '+esc(mode==="Tout"?l.cat:mode)+'</span><h1>'+esc(l.title)+'</h1><p>'+esc(l.desc)+'</p></div><div class="panel"><div class="row"><h3>Ta leçon</h3><span class="pill">'+(l.kind==="vocab"?l.pairs.length:l.questions.length)+' exercices</span></div>'+(l.rule?'<div class="banner">'+esc(l.rule)+'</div>':l.passage?'<div class="passage">'+esc(l.passage)+'</div>':mode==="Écoute"?'<p class="subtitle">Écoute chaque phrase avant de choisir sa traduction.</p>':'<p class="subtitle">Découvre les expressions, puis entraîne-toi.</p>')+(l.pairs&&mode!=="Écoute"?'<div class="wordlist">'+l.pairs.map((pair,i)=>'<div class="word"><div><b>'+esc(pair[0])+'</b><small style="display:block">'+esc(pair[1])+'</small></div><button class="sound" aria-label="Écouter" onclick="speakPair('+i+')">♫</button></div>').join("")+'</div>':'')+'<button class="primary full" style="margin-top:17px" onclick="beginLesson()">Start lesson →</button></div></div>'}
+function intro(){let l=DATA.find(a=>a.id===activeLesson?.id);if(!l){go("learn");return}let mode=activeLesson.mode;main.innerHTML='<div class="quiz"><button class="link" onclick="go(\'learn\')">← Retour aux leçons</button><div class="intro"><span class="eyebrow">'+l.level+' · '+esc(mode==="Tout"?l.cat:mode)+'</span><h1>'+esc(l.title)+'</h1><p>'+esc(l.desc)+'</p></div><div class="panel"><div class="row"><h3>Ta leçon</h3><span class="pill">'+(l.kind==="vocab"?l.pairs.length:l.questions.length)+' exercices</span></div>'+(l.rule?'<div class="banner">'+esc(l.rule)+'</div><div class="passage"><b>Exemple</b><br>'+esc(l.questions[0].q.replace("___",l.questions[0].correct))+'<br><small>'+esc(l.questions[0].exp)+'</small></div>'+(l.notes?'<div style="margin:12px 0"><h3>À retenir</h3><div class="passage"><b>'+esc(l.notes[0])+'</b><p style="margin-top:7px">'+esc(l.notes[1])+'</p><p style="margin-top:9px;color:#8f4b24"><b>Piège fréquent :</b> '+esc(l.notes[2])+'</p></div></div>':''):l.passage?'<div class="passage">'+esc(l.passage)+'</div>':(mode==="Écoute"||l.kind==="dialogue")?'<p class="subtitle">'+(l.kind==="dialogue"?'Écoute le dialogue attentivement. Tu peux le relancer autant de fois que tu le souhaites, puis répondre aux questions.':'Écoute chaque phrase avant de choisir sa traduction.')+'</p>':'<p class="subtitle">Découvre les expressions, puis entraîne-toi.</p>')+(l.pairs&&mode!=="Écoute"?'<div class="wordlist">'+l.pairs.map((pair,i)=>'<div class="word"><div><b>'+esc(pair[0])+'</b><small style="display:block">'+esc(pair[1])+'</small></div><button class="sound" aria-label="Écouter" onclick="speakPair('+i+')">♫</button></div>').join("")+'</div>':'')+'<button class="primary full" style="margin-top:17px" onclick="beginLesson()">Start lesson →</button></div></div>'}
 function speak(t){if(!("speechSynthesis" in window)){toast("Lecture vocale non disponible sur ce navigateur.");return false}try{speechSynthesis.cancel();let v=new SpeechSynthesisUtterance(t);v.lang=p().accent;v.rate=.88;let voices=speechSynthesis.getVoices();let voice=voices.find(x=>x.lang.replace("_","-")===v.lang)||voices.find(x=>x.lang.startsWith("en"));if(voice)v.voice=voice;v.onerror=()=>toast("La lecture vocale n’a pas pu démarrer.");speechSynthesis.speak(v);return true}catch(e){toast("Impossible de lire l’audio.");return false}}
 function speakPair(i){let l=DATA.find(a=>a.id===activeLesson?.id);if(l?.pairs[i])speak(l.pairs[i][0])}
 function beginLesson(){let l=DATA.find(a=>a.id===activeLesson.id);startSession(selectQuestions(l,activeLesson.mode),l.title,"lesson",l.id)}
 function startSession(qs,title,kind,lesson=null){if(!qs.length)return;session={qs:qs.map(q=>({...q,options:q.options?shuffle(q.options):undefined})),title,kind,lesson,index:0,score:0,answered:false,chosen:null,results:[],start:Date.now(),last:Date.now(),sec:0};go("quiz")}
 function current(){return session?.qs[session.index]}
-function quiz(){let s=session,q=current();if(!s||!q){go("home");return}let html='<div class="quiz"><div class="quizbar"><button class="x" aria-label="Quitter" onclick="go(\'home\')">×</button><div class="progress"><i style="width:'+pct(s.index+(s.answered?1:0),s.qs.length)+'%"></i></div><b>'+ (s.index+1)+'/'+s.qs.length+'</b></div><div class="quizcard"><div class="row"><span class="pill">'+q.level+' · '+esc(q.skill)+'</span><small>'+esc(s.title)+'</small></div><p class="questionLabel" style="margin-top:18px">'+esc(q.type)+'</p>'+(q.passage?'<div class="passage">'+esc(q.passage)+'</div>':'')+'<h2>'+esc(q.q)+'</h2>'+(q.audio?'<button class="audio" onclick="playQuestion()">♫ &nbsp; Écouter la phrase</button>':'')+(q.write?'<form id="writeForm"><input class="answerInput" id="answerInput" placeholder="Ta réponse en anglais…" autocomplete="off" autocapitalize="off" spellcheck="false" '+(s.answered?'disabled value="'+esc(s.chosen)+'"':'required')+'>'+(s.answered?'':'<button class="primary full" style="margin-top:12px" type="submit">Vérifier</button><button type="button" class="link full" onclick="answer(\'\')">Je ne sais pas</button>')+'</form>':q.options.map((o,i)=>'<button class="option '+(s.answered?(o===q.correct?"correct":o===s.chosen?"wrong":""):"")+'" '+(s.answered?"disabled":"")+' onclick="pick('+i+')"><span class="letter">'+(s.answered&&o===q.correct?"✓":String.fromCharCode(65+i))+'</span>'+esc(o)+'</button>').join(""))+(s.answered?'<div class="feedback '+(s.ok?"":"bad")+'"><h3>'+(s.ok?["Excellent! 🎉","Great job! ✨","Spot on! ✓","Well done! 🙌"][s.index%4]:"Pas encore, mais tu progresses !")+'</h3>'+(s.ok?'':'<p><b>Réponse : '+esc(q.correct)+'</b></p>')+'<p>'+esc(q.exp)+'</p>'+(q.en?'<button class="link" onclick="speakCurrent()">♫ Écouter et répéter</button>':'')+'<button class="primary full" onclick="nextQuestion()">'+(s.index===s.qs.length-1?"Voir mes résultats":"Continuer →")+'</button></div>':'')+'</div></div>';main.innerHTML=html;let f=document.getElementById("writeForm");if(f&&!s.answered)f.onsubmit=e=>{e.preventDefault();answer(document.getElementById("answerInput").value)}}
+function quiz(){let s=session,q=current();if(!s||!q){go("home");return}let html='<div class="quiz"><div class="quizbar"><button class="x" aria-label="Quitter" onclick="go(\'home\')">×</button><div class="progress"><i style="width:'+pct(s.index+(s.answered?1:0),s.qs.length)+'%"></i></div><b>'+ (s.index+1)+'/'+s.qs.length+'</b></div><div class="quizcard"><div class="row"><span class="pill">'+q.level+' · '+esc(q.skill)+'</span><small>'+esc(s.title)+'</small></div><p class="questionLabel" style="margin-top:18px">'+esc(q.type)+'</p>'+(q.passage?'<div class="passage">'+esc(q.passage)+'</div>':'')+'<h2>'+esc(q.q)+'</h2>'+(q.audio?'<button class="audio" onclick="playQuestion()">♫ &nbsp; Écouter '+(q.transcript?'le dialogue':'la phrase')+'</button>':'')+(q.write?'<form id="writeForm"><input class="answerInput" id="answerInput" placeholder="Ta réponse en anglais…" autocomplete="off" autocapitalize="off" spellcheck="false" '+(s.answered?'disabled value="'+esc(s.chosen)+'"':'required')+'>'+(s.answered?'':'<button class="primary full" style="margin-top:12px" type="submit">Vérifier</button><button type="button" class="link full" onclick="answer(\'\')">Je ne sais pas</button>')+'</form>':q.options.map((o,i)=>'<button class="option '+(s.answered?(o===q.correct?"correct":o===s.chosen?"wrong":""):"")+'" '+(s.answered?"disabled":"")+' onclick="pick('+i+')"><span class="letter">'+(s.answered&&o===q.correct?"✓":String.fromCharCode(65+i))+'</span>'+esc(o)+'</button>').join(""))+(s.answered?'<div class="feedback '+(s.ok?"":"bad")+'"><h3>'+(s.ok?["Excellent! 🎉","Great job! ✨","Spot on! ✓","Well done! 🙌","Nice one, my friend!","You nailed it!","That’s the spirit!","Look at you go!"][s.index%8]:["Not quite — on apprend !","Oups, regarde la règle 👇","Almost! Tu y arriveras.","Pas grave, une erreur de moins demain."][s.index%4])+'</h3>'+(s.ok?'':'<p><b>Réponse modèle : '+esc(q.correct)+'</b></p>')+'<p>'+esc(q.exp)+'</p>'+(q.write&&q.alternatives?.length?'<p><small>Autres formulations acceptées : '+esc(q.alternatives.filter(a=>norm(a)!==norm(q.correct)).join(' / ')||'variantes de contraction')+'</small></p>':'')+(q.transcript?'<details style="margin-top:10px"><summary>Lire la transcription</summary><p>'+esc(q.transcript)+'</p></details>':'')+(q.en?'<button class="link" onclick="speakCurrent()">♫ Écouter et répéter</button>':'')+'<button class="primary full" onclick="nextQuestion()">'+(s.index===s.qs.length-1?"Voir mes résultats":"Continuer →")+'</button></div>':'')+'</div></div>';main.innerHTML=html;let f=document.getElementById("writeForm");if(f&&!s.answered)f.onsubmit=e=>{e.preventDefault();answer(document.getElementById("answerInput").value)}}
 function playQuestion(){if(current()?.audio)speak(current().audio)}
 function speakCurrent(){if(current()?.en)speak(current().en)}
 function pick(i){let q=current();if(q?.options&&i>=0&&i<q.options.length)answer(q.options[i])}
-function norm(str){return String(str).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/[.,?!…:;]/g,"").replace(/\s+/g," ").trim().replace(/\bi'm\b/g,"i am").replace(/\bcan't\b/g,"cannot").replace(/\bwe're\b/g,"we are").replace(/\bI'd\b/gi,"i would").replace(/\bI'll\b/gi,"i will").replace(/\bwouldn't\b/g,"would not").replace(/\bdon't\b/g,"do not").replace(/\bdoesn't\b/g,"does not").replace(/\bit's\b/g,"it is").replace(/\bthat's\b/g,"that is")}
-function answer(v){let s=session,q=current();if(!s||s.answered||!q)return;s.answered=true;s.chosen=v;s.ok=norm(v)===norm(q.correct);if(s.ok)s.score++;s.results.push({q,ok:s.ok});const spent=Math.min(180,Math.max(1,Math.round((Date.now()-s.last)/1000)));s.sec+=spent;quiz();setTimeout(()=>{document.querySelector(".feedback")?.scrollIntoView({block:"nearest",behavior:"smooth"})},30)}
+function norm(str){
+ let t=String(str).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/[.,?!…:;]/g," ").replace(/\s+/g," ").trim();
+ const contractions={"i'm":"i am","you're":"you are","we're":"we are","they're":"they are","i've":"i have","you've":"you have","we've":"we have","they've":"they have","i'll":"i will","you'll":"you will","he'll":"he will","she'll":"she will","we'll":"we will","they'll":"they will","can't":"cannot","cannot":"cannot","won't":"will not","don't":"do not","doesn't":"does not","didn't":"did not","isn't":"is not","aren't":"are not","wasn't":"was not","weren't":"were not","haven't":"have not","hasn't":"has not","hadn't":"had not","wouldn't":"would not","shouldn't":"should not","couldn't":"could not","mustn't":"must not","let's":"let us"};
+ for(const [a,b] of Object.entries(contractions))t=t.replace(new RegExp("\\b"+a+"\\b","g"),b);
+ t=t.replace(/\bcan not\b/g,"cannot");
+ // Unambiguous would + like/rather/prefer; preserve other ambiguous 'd/'s.
+ t=t.replace(/\b(i|you|he|she|we|they)'d (like|rather|prefer|appreciate)\b/g,"$1 would $2");
+ return t.replace(/\s+/g," ").trim();
+}
+function accepts(q,v){
+ if(!q.write)return v===q.correct;
+ const candidate=norm(v);if(!candidate)return false;
+ return [q.correct,...(q.alternatives||[])].some(a=>norm(a)===candidate);
+}
+function answer(v){let s=session,q=current();if(!s||s.answered||!q)return;s.answered=true;s.chosen=v;s.ok=accepts(q,v);if(s.ok)s.score++;s.results.push({q,ok:s.ok});const spent=Math.min(180,Math.max(1,Math.round((Date.now()-s.last)/1000)));s.sec+=spent;quiz();setTimeout(()=>{document.querySelector(".feedback")?.scrollIntoView({block:"nearest",behavior:"smooth"})},30)}
 function nextQuestion(){let s=session;if(!s?.answered)return;if(s.index+1>=s.qs.length){finish();return}if("speechSynthesis"in window)speechSynthesis.cancel();s.index++;s.answered=false;s.chosen=null;s.last=Date.now();quiz();window.scrollTo(0,0)}
 function finish(){let s=session,u=p();if(!s||s.finished)return;s.finished=true;let ratio=pct(s.score,s.qs.length);if(s.kind!=="placement"){const d=u.daily[today()]||{sec:0,correct:0,total:0};d.sec+=s.sec;d.correct+=s.score;d.total+=s.qs.length;u.daily[today()]=d;u.xp+=s.score*10;for(let {q,ok} of s.results){let sk=u.skills[q.skill]||{correct:0,total:0};sk.total++;if(ok)sk.correct++;u.skills[q.skill]=sk;if(ok)delete u.errors[q.id];else u.errors[q.id]={q,misses:(u.errors[q.id]?.misses||0)+1};}if(s.lesson){let old=u.progress[s.lesson]||{attempts:0,best:0,passed:false};u.progress[s.lesson]={attempts:old.attempts+1,best:Math.max(old.best,ratio),passed:old.passed||ratio>=70,last:today()}}u.history.unshift({title:s.title,score:s.score,total:s.qs.length,date:today()});u.history=u.history.slice(0,100)}else{s.suggested=placementLevel(s.results)}save();page="result";render();window.scrollTo(0,0)}
 function result(){let s=session;if(!s?.finished){go("home");return}let r=pct(s.score,s.qs.length);main.innerHTML='<div class="quiz"><div class="panel result"><div class="trophy">'+(r>=70?"🏆":"🌱")+'</div><h1>'+(s.kind==="placement"?"Test terminé !":r>=70?"Brilliant!":"Keep going!")+'</h1><p class="subtitle">'+esc(s.title)+'</p><div class="stats">'+statBox("✓",s.score+"/"+s.qs.length,"Bonnes réponses")+statBox("🎯",r+"%","Réussite")+statBox("✦",s.kind==="placement"?"—":"+"+s.score*10,"XP")+'</div>'+(s.kind==="placement"?'<div class="banner"><h3>Niveau suggéré : '+s.suggested+'</h3>Indication basée sur ce court test écrit, pas une certification CECRL.</div><button class="primary full" onclick="applyPlacement()">Choisir '+s.suggested+'</button>': '<div class="banner">'+(r>=70?"Tu as réussi cette session !":"Continue à t’entraîner : l’objectif est de 70 %.")+'<br>'+ (s.qs.length-s.score)+' erreur(s) à revoir.</div>')+'<button class="secondary full" style="margin-top:10px" onclick="leaveResult(\''+(s.kind==="placement"?"profile":"home")+'\')">Retour '+(s.kind==="placement"?"au profil":"à l’accueil")+'</button></div>'+(s.kind!=="placement"&&s.score<s.qs.length?'<button class="lesson" style="margin-top:15px" onclick="leaveResult(\'review\')"><span class="ico">↻</span><div class="grow"><b>Revoir mes erreurs</b><small>Repars sur de bonnes bases.</small></div><span class="arrow">›</span></button>':'')+'</div>'}
@@ -349,19 +952,19 @@ function leaveResult(v){session=null;go(v)}
 function askExit(cb){modal.innerHTML='<div class="modal"><div class="panel"><h2>Quitter la leçon ?</h2><p class="subtitle">Cette session ne sera pas enregistrée.</p><div class="split" style="margin-top:20px"><button class="secondary" id="keep">Continuer</button><button class="primary" id="exit">Quitter</button></div></div></div>';document.getElementById("keep").onclick=closeModal;document.getElementById("exit").onclick=()=>{closeModal();page="home";cb()}}
 function closeModal(){modal.innerHTML=""}
 function review(){let errors=Object.values(p().errors);main.innerHTML='<h1>Réviser</h1><p class="subtitle">Les erreurs sont des occasions d’apprendre.</p><div class="hero"><div class="heroArt">↻</div><div class="heroContent"><span class="eyebrow">RÉVISION PERSONNALISÉE</span><h2>'+errors.length+' exercice'+(errors.length===1?"":"s")+' à revoir</h2><p>Une bonne réponse retire l’exercice de tes erreurs.</p>'+(errors.length?'<button class="whiteBtn" onclick="startReview()">Réviser maintenant →</button>':'<button class="whiteBtn" onclick="openCategory(\'Tout\')">Faire une leçon →</button>')+'</div></div><div class="section"><h2>À retravailler</h2>'+(errors.length?errors.slice(0,50).map(e=>'<div class="lesson"><span class="ico">↻</span><div class="grow"><b>'+esc(e.q.audio?"Exercice d’écoute":e.q.q)+'</b><small>'+esc(e.q.skill)+' · '+e.q.level+'</small></div><span class="pill">'+e.misses+'×</span></div>').join(""):'<div class="panel listEmpty"><div class="big">🌿</div><h3>Tout est à jour !</h3><p class="muted">Tes erreurs apparaîtront ici après une leçon.</p></div>')+'</div>'}
-function startReview(){startSession(shuffle(Object.values(p().errors).map(e=>e.q)).slice(0,15),"Mes erreurs","review")}
+function startReview(){startSession(shuffle(Object.values(p().errors).map(e=>{let l=DATA.find(a=>a.id===e.q.lesson);let updated=l&&bank(l).find(q=>q.id===e.q.id);return updated||e.q})).slice(0,15),"Mes erreurs","review")}
 function dictionary(){let ls=DATA.filter(l=>l.pairs);main.innerHTML='<button class="link" onclick="go(\'learn\')">← Apprendre</button><h1>Dictionnaire</h1><p class="subtitle">Recherche dans les expressions de toutes les leçons.</p><label class="field"><input id="searchword" placeholder="Ex. deadline, réunion…" autocomplete="off"></label><div id="dictList" class="panel wordlist"></div>';let input=document.getElementById("searchword");input.oninput=()=>drawDict(ls,input.value);drawDict(ls,"")}
 let dictWords=[];
 function drawDict(ls,query){dictWords=ls.flatMap(l=>l.pairs.map(a=>[...a,l.level])).filter(a=>!query||a.join(" ").toLowerCase().includes(query.toLowerCase().trim()));document.getElementById("dictList").innerHTML=dictWords.length?dictWords.map((a,i)=>'<div class="word"><div><b>'+esc(a[0])+'</b><small style="display:block">'+esc(a[1])+' · '+a[2]+'</small></div><button class="sound" onclick="dictSpeak('+i+')" aria-label="Écouter">♫</button></div>').join(""):'Aucun résultat.'}
 function dictSpeak(i){if(dictWords[i])speak(dictWords[i][0])}
 function stats(){let u=p(),days=Object.values(u.daily),total=days.reduce((a,d)=>a+d.total,0),correct=days.reduce((a,d)=>a+d.correct,0),sec=days.reduce((a,d)=>a+d.sec,0),week=Array.from({length:7},(_,i)=>{let key=dayAt(i-6);return {key,sec:u.daily[key]?.sec||0}}),max=Math.max(60,...week.map(d=>d.sec));main.innerHTML='<h1>Tes progrès</h1><p class="subtitle">Every little step counts.</p><div class="stats">'+statBox("✦",u.xp,"Points XP")+statBox("🎯",total?pct(correct,total)+"%":"—","Réussite")+statBox("◷",minutes(sec),"Minutes")+'</div><div class="section"><div class="panel"><div class="row"><h2>Les 7 derniers jours</h2><span class="pill">'+streak()+' 🔥</span></div><div class="barweek">'+week.map(d=>'<div><small>'+minutes(d.sec)+'m</small><i style="height:'+Math.max(3,Math.round(d.sec/max*70))+'px;background:'+(d.sec?"":"#e6e9f1")+'"></i><small>'+new Date(d.key+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short"}).replace(".","")+'</small></div>').join("")+'</div></div></div><div class="section"><div class="sectionhead"><h2>Compétences</h2></div><div class="panel">'+["Vocabulaire","Grammaire","Écoute","Lecture","Expression"].map(c=>{let s=u.skills[c]||{correct:0,total:0},v=pct(s.correct,s.total);return '<div class="metric"><div class="row"><b>'+c+'</b><small>'+(s.total?v+"% · "+s.total+" exercices":"Non testé")+'</small></div><div class="progress"><i style="width:'+v+'%"></i></div></div>'}).join("")+'<p class="legend">Taux de bonnes réponses, pas une mesure officielle de niveau.</p></div></div><div class="section"><h2>Historique</h2>'+(u.history.length?u.history.slice(0,20).map(h=>'<div class="lesson"><span class="ico">✓</span><div class="grow"><b>'+esc(h.title)+'</b><small>'+esc(h.date)+'</small></div><span class="pill '+(pct(h.score,h.total)>=70?"ok":"")+'">'+h.score+'/'+h.total+'</span></div>').join(""):'<p class="subtitle">Tes séances terminées apparaîtront ici.</p>')+'</div>'}
-function profile(){let u=p();main.innerHTML='<h1>Mon profil</h1><p class="subtitle">Adapte ton expérience à tes besoins.</p><div class="panel section"><div class="row"><div class="avatar" style="width:60px;height:60px;font-size:26px">'+esc(u.name[0].toUpperCase())+'</div><div style="flex:1"><h2>'+esc(u.name)+'</h2><p class="muted">'+u.level+' · '+shortLevel(u.level)+'</p></div><span class="pill">'+u.xp+' XP</span></div><form id="settings"><label class="field">Prénom<input id="editName" maxlength="40" value="'+esc(u.name)+'" required></label><div class="split"><label class="field">Niveau<select id="editLevel">'+LEVELS.map(l=>'<option '+(l===u.level?"selected":"")+'>'+l+'</option>').join("")+'</select></label><label class="field">Objectif (minutes)<select id="editGoal">'+[5,10,15,20,30].map(m=>'<option '+(m===u.goal?"selected":"")+'>'+m+'</option>').join("")+'</select></label></div><label class="field">Accent<select id="editAccent"><option value="en-GB" '+(u.accent==="en-GB"?"selected":"")+'>🇬🇧 Britannique</option><option value="en-US" '+(u.accent==="en-US"?"selected":"")+'>🇺🇸 Américain</option></select></label><button class="primary full" type="submit">Enregistrer</button></form><button class="secondary full" style="margin-top:10px" onclick="startPlacement()">Faire un test de niveau</button></div><div class="section"><h2>Profils</h2><div class="panel" style="margin-top:10px">'+db.profiles.map((x,i)=>'<div class="setting row"><div><b>'+esc(x.name)+'</b><small style="display:block">'+x.level+'</small></div>'+(x.id===u.id?'<span class="pill ok">Actif</span>':'<button class="secondary" onclick="switchIndex('+i+')">Choisir</button>')+'</div>').join("")+'<button class="secondary full" style="margin-top:12px" onclick="go(\'new\')">+ Ajouter un profil</button></div></div><div class="section"><h2>Mes données</h2><div class="panel" style="margin-top:10px"><p class="muted">Les données restent sur cet appareil. Exporte régulièrement une sauvegarde, notamment avant de changer de téléphone.</p><div class="split" style="margin-top:12px"><button class="secondary" onclick="exportData()">Exporter</button><button class="secondary" onclick="document.getElementById(\'importFile\').click()">Restaurer</button></div><input id="importFile" type="file" accept=".json,application/json" hidden><button class="link danger" onclick="deleteProfile()">Supprimer ce profil</button></div><p class="legend">English Trainer BB · V1.0 · Contenu A1–B2 · Aucun compte en ligne.</p></div>';document.getElementById("settings").onsubmit=e=>{e.preventDefault();let n=document.getElementById("editName").value.trim();if(!n)return;u.name=n.slice(0,40);u.level=document.getElementById("editLevel").value;u.goal=Number(document.getElementById("editGoal").value);u.accent=document.getElementById("editAccent").value;level=u.level;save();render();toast("Profil enregistré ✓")};document.getElementById("importFile").onchange=importData}
+function profile(){let u=p();main.innerHTML='<h1>Mon profil</h1><p class="subtitle">Adapte ton expérience à tes besoins.</p><div class="panel section"><div class="row"><div class="avatar" style="width:60px;height:60px;font-size:26px">'+esc(u.name[0].toUpperCase())+'</div><div style="flex:1"><h2>'+esc(u.name)+'</h2><p class="muted">'+u.level+' · '+shortLevel(u.level)+'</p></div><span class="pill">'+u.xp+' XP</span></div><form id="settings"><label class="field">Prénom<input id="editName" maxlength="40" value="'+esc(u.name)+'" required></label><div class="split"><label class="field">Niveau<select id="editLevel">'+LEVELS.map(l=>'<option '+(l===u.level?"selected":"")+'>'+l+'</option>').join("")+'</select></label><label class="field">Objectif (minutes)<select id="editGoal">'+[5,10,15,20,30].map(m=>'<option '+(m===u.goal?"selected":"")+'>'+m+'</option>').join("")+'</select></label></div><label class="field">Accent<select id="editAccent"><option value="en-GB" '+(u.accent==="en-GB"?"selected":"")+'>🇬🇧 Britannique</option><option value="en-US" '+(u.accent==="en-US"?"selected":"")+'>🇺🇸 Américain</option></select></label><button class="primary full" type="submit">Enregistrer</button></form><button class="secondary full" style="margin-top:10px" onclick="startPlacement()">Faire un test de niveau</button></div><div class="section"><h2>Profils</h2><div class="panel" style="margin-top:10px">'+db.profiles.map((x,i)=>'<div class="setting row"><div><b>'+esc(x.name)+'</b><small style="display:block">'+x.level+'</small></div>'+(x.id===u.id?'<span class="pill ok">Actif</span>':'<button class="secondary" onclick="switchIndex('+i+')">Choisir</button>')+'</div>').join("")+'<button class="secondary full" style="margin-top:12px" onclick="go(\'new\')">+ Ajouter un profil</button></div></div><div class="section"><h2>Mes données</h2><div class="panel" style="margin-top:10px"><p class="muted">Les données restent sur cet appareil. Exporte régulièrement une sauvegarde, notamment avant de changer de téléphone.</p><div class="split" style="margin-top:12px"><button class="secondary" onclick="exportData()">Exporter</button><button class="secondary" onclick="document.getElementById(\'importFile\').click()">Restaurer</button></div><input id="importFile" type="file" accept=".json,application/json" hidden><button class="link danger" onclick="deleteProfile()">Supprimer ce profil</button></div><p class="legend">English Trainer BB · V2.0 · Contenu A1–C2 · Aucun compte en ligne.</p></div>';document.getElementById("settings").onsubmit=e=>{e.preventDefault();let n=document.getElementById("editName").value.trim();if(!n)return;u.name=n.slice(0,40);u.level=document.getElementById("editLevel").value;u.goal=Number(document.getElementById("editGoal").value);u.accent=document.getElementById("editAccent").value;level=u.level;save();render();toast("Profil enregistré ✓")};document.getElementById("importFile").onchange=importData}
 function switchIndex(i){if(db.profiles[i])switchProfile(db.profiles[i].id)}
 function exportData(){let a=document.createElement("a"),url=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:"application/json"}));a.href=url;a.download="English_Trainer_BB_sauvegarde_"+today()+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
 function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!validDb(x))throw Error();modal.innerHTML='<div class="modal"><div class="panel"><h2>Restaurer la sauvegarde ?</h2><p class="subtitle">Les profils actuels seront remplacés par les '+x.profiles.length+' profil(s) du fichier.</p><div class="split" style="margin-top:18px"><button class="secondary" onclick="closeModal()">Annuler</button><button class="primary" id="restore">Restaurer</button></div></div></div>';document.getElementById("restore").onclick=()=>{db=x;save();closeModal();level=p()?.level||"B1";go("home");toast("Sauvegarde restaurée ✓")}}catch(err){toast("Fichier de sauvegarde invalide.")}};r.readAsText(f)}
 function deleteProfile(){modal.innerHTML='<div class="modal"><div class="panel"><h2>Supprimer '+esc(p().name)+' ?</h2><p class="subtitle">Toute la progression de ce profil sera perdue si tu n’as pas de sauvegarde.</p><div class="split" style="margin-top:18px"><button class="secondary" onclick="closeModal()">Annuler</button><button id="del" class="primary">Supprimer</button></div></div></div>';document.getElementById("del").onclick=()=>{db.profiles=db.profiles.filter(x=>x.id!==db.active);db.active=db.profiles[0]?.id||null;save();closeModal();level=p()?.level||"B1";go("home")}}
-function startPlacement(){let qs=[];for(let l of LEVELS.slice(0,4)){let grams=DATA.filter(x=>x.level===l&&x.kind==="grammar");for(let j=0;j<3;j++){let g=grams[j%grams.length];qs.push(bank(g)[j%g.questions.length])}}startSession(qs,"Test de positionnement","placement")}
-function placementLevel(results){let chosen="A1";for(let i=0;i<4;i++){let lev=LEVELS[i],a=results.filter(r=>r.q.level===lev);if(a.filter(r=>r.ok).length>=2)chosen=lev;else break}return chosen}
+function startPlacement(){let qs=[];for(let l of LEVELS){let grams=DATA.filter(x=>x.level===l&&x.kind==="grammar");for(let j=0;j<3;j++){let g=grams[j%grams.length];qs.push(bank(g)[j%g.questions.length])}}startSession(qs,"Test de positionnement","placement")}
+function placementLevel(results){let chosen="A1";for(let i=0;i<LEVELS.length;i++){let lev=LEVELS[i],a=results.filter(r=>r.q.level===lev);if(a.filter(r=>r.ok).length>=2)chosen=lev;else break}return chosen}
 function applyPlacement(){if(session?.suggested){p().level=session.suggested;level=p().level;category="Tout";save();leaveResult("home")}}
 if(p())level=p().level;
 render();
