@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111a33"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>English Trainer BB</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#f4f6fb;--paper:#fff;--ink:#17243a;--muted:#66758b;--line:#e4e9f1;--nav:#111a33;--brand:#5849dc;--brand2:#7869ee;--mint:#a4f3d9;--green:#107d61;--red:#b8384d;--shadow:0 12px 40px #17243a0d;--r:24px}*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}button,input,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9c90ff;outline-offset:3px}button{border:0;color:inherit;background:none}a{color:inherit}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,5vw,39px);line-height:1.13;letter-spacing:-1.5px}h2{font-size:21px;letter-spacing:-.6px}h3{font-size:16px;letter-spacing:-.2px}small,.muted{color:var(--muted)}small{font-size:12px}.app{max-width:980px;margin:auto;min-height:100dvh}.top{background:var(--nav);color:white;padding:calc(16px + env(safe-area-inset-top)) 24px 17px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:19px;letter-spacing:-.7px}.logo{width:37px;height:37px;background:var(--mint);color:#163d34;border-radius:12px;display:grid;place-items:center;font-size:21px;font-weight:950;letter-spacing:-2px;transform:rotate(-4deg)}.brand small{display:block;color:#a8b7d1;font-weight:500;line-height:1.2;letter-spacing:1px;font-size:9px;text-transform:uppercase}.userBtn{display:flex;align-items:center;gap:7px;color:#e0e6f4;font-weight:650;font-size:13px}.avatar{height:34px;width:34px;display:grid;place-items:center;border-radius:50%;background:#ddd8ff;color:#4136a7;font-weight:900}main{padding:24px 22px 115px}.subtitle{color:var(--muted);font-size:14px;margin-top:6px}.row{display:flex;align-items:center;gap:12px;justify-content:space-between}.section{margin-top:27px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}.link{color:var(--brand);font-weight:750;font-size:13px;padding:8px 0}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:800;color:#8d82ff}.hero{position:relative;overflow:hidden;padding:24px;background:linear-gradient(115deg,#5141ce,#7664eb);border-radius:29px;color:white;box-shadow:0 12px 28px #5648d43b;min-height:194px;margin-top:20px}.hero:after,.hero:before{content:"";position:absolute;border:1px solid #ffffff27;border-radius:50%;width:270px;height:270px;right:-110px;top:-95px;pointer-events:none}.hero:after{width:215px;height:215px;right:-84px;top:-68px}.heroContent{position:relative;z-index:1;max-width:80%}.hero .eyebrow{color:#dcd8ff}.hero h2{font-size:25px;line-height:1.16;margin:9px 0 6px;max-width:290px}.hero p{color:#eeeaff;font-size:13px;max-width:250px}.heroArt{position:absolute;right:13px;bottom:15px;width:94px;height:101px;transform:rotate(8deg);display:grid;place-items:center;border-radius:24px;background:#b9afff3b;border:1px solid #ffffff54;color:#e5e0ff;font-size:42px;font-weight:900;letter-spacing:-4px}.primary,.secondary,.whiteBtn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:13px 18px;font-weight:800;border-radius:15px;min-height:47px}.primary{background:var(--brand);color:white;box-shadow:0 5px 14px #5141ce25}.primary:hover{background:#483bc0}.whiteBtn{background:var(--mint);color:#183d39;margin-top:17px}.secondary{border:1px solid var(--line);background:var(--paper)}.full{width:100%}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:17px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:19px;padding:13px 11px;min-width:0}.stat .value{font-size:22px;font-weight:850;letter-spacing:-.6px;line-height:1.3}.stat small{display:block;margin-top:2px;line-height:1.2}.stat .symbol{font-size:16px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:17px;box-shadow:var(--shadow)}.progress{height:8px;background:#e9e9f4;border-radius:20px;overflow:hidden}.progress>i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#6251e6,#9c91ff);transition:width .3s}.daily{display:flex;gap:14px;align-items:center;margin-top:14px}.daily>div:last-child{flex:1}.ring{flex:0 0 65px;width:65px;height:65px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--brand) var(--pct),#e8e7f2 0);position:relative}.ring:after{content:"";position:absolute;inset:7px;background:var(--paper);border-radius:50%}.ring b{position:relative;z-index:1;font-size:15px}.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{background:var(--paper);border:1px solid var(--line);border-radius:21px;padding:15px;text-align:left;position:relative;min-height:108px;box-shadow:0 5px 17px #21345406}.tile:hover,.lesson:hover{border-color:#b9adff;transform:translateY(-1px)}.tile .ico{font-size:22px;width:43px;height:43px;border-radius:13px;display:grid;place-items:center;margin-bottom:9px;background:var(--t,#eae6ff)}.tile b{display:block;font-size:14px}.tile small{display:block}.arrow{color:#8e98ac;font-size:20px}.tile .arrow{position:absolute;right:14px;top:17px}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);max-width:980px;width:100%;background:#fff;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:8px 8px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -8px 25px #29396009;z-index:5}.nav button{padding:7px 2px 4px;display:grid;justify-items:center;gap:3px;font-size:10px;font-weight:650;color:#778399}.nav button.on{color:var(--brand)}.nav .navico{font-size:23px;line-height:1;min-width:35px;padding:4px 8px;border-radius:12px}.nav .on .navico{background:#edeaff}.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:7px 0 12px}.chip{white-space:nowrap;min-height:40px;padding:9px 14px;background:white;border:1px solid var(--line);border-radius:13px;font-weight:750;font-size:13px;color:var(--muted)}.chip.on{color:#fff;background:var(--brand);border-color:var(--brand)}.lesson{display:flex;width:100%;align-items:center;gap:13px;text-align:left;padding:14px;background:var(--paper);border:1px solid var(--line);border-radius:20px;margin:9px 0;transition:.15s}.lesson .ico{width:49px;height:49px;border-radius:16px;display:grid;place-items:center;font-size:23px;flex-shrink:0;background:#edeaff}.lesson .grow{flex:1;min-width:0}.lesson b{display:block}.lesson small{display:block;line-height:1.35}.pill{display:inline-flex;align-items:center;gap:4px;background:#edeaff;color:#5041c0;font-size:11px;font-weight:800;padding:5px 9px;border-radius:20px;white-space:nowrap}.pill.ok{background:#ddf7e9;color:#107d61}.listEmpty{text-align:center;padding:35px 20px}.listEmpty .big{font-size:42px;margin-bottom:12px}.banner{padding:14px;background:#eae7ff;border-radius:17px;color:#4336a4;font-size:13px;margin:14px 0}.field{display:grid;gap:7px;margin:15px 0;font-weight:700}.field input,.field select,.answerInput{width:100%;background:#f9faff;border:1px solid #dfe4ee;border-radius:14px;padding:13px 14px;color:var(--ink);outline:none;font-size:16px}.field input:focus,.answerInput:focus{border-color:var(--brand)}.split{display:grid;grid-template-columns:1fr 1fr;gap:10px}.setting{padding:15px 0;border-bottom:1px solid var(--line)}.setting:last-child{border:0}.danger{color:var(--red)}.quiz{max-width:680px;margin:auto}.quizbar{display:flex;gap:14px;align-items:center;margin-bottom:20px}.quizbar .progress{flex:1;height:10px}.x{font-size:25px;color:var(--muted);width:38px;min-height:42px}.quizcard{background:white;border:1px solid var(--line);border-radius:26px;padding:21px;box-shadow:var(--shadow)}.quizcard h2{font-size:25px;line-height:1.25;margin:14px 0 19px}.questionLabel{color:var(--muted);font-weight:700;font-size:13px}.option{min-height:55px;display:flex;text-align:left;gap:11px;align-items:center;width:100%;padding:13px;border:1.5px solid var(--line);border-radius:15px;background:#fff;margin-top:10px;font-weight:650;font-size:16px}.option .letter{display:grid;place-items:center;min-width:29px;height:29px;border-radius:9px;background:#f0f2f8;color:#738097;font-size:12px;font-weight:850}.option.correct{background:#e5f8ee;border-color:#76cfac;color:#126447}.option.wrong{background:#fff0f1;border-color:#e996a0;color:#a22137}.option:disabled{cursor:default}.feedback{margin-top:17px;background:#e7f8ef;color:#135f45;border-radius:17px;padding:16px}.feedback.bad{background:#fff0f1;color:#9e263a}.feedback p{font-size:14px;margin-top:5px}.feedback .primary{margin-top:13px}.audio{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:16px;border:1px solid #ded9ff;background:#f1eeff;border-radius:17px;color:#4f40c1;font-weight:800;margin:10px 0}.passage{font-size:15px;line-height:1.75;background:#f4f6fb;padding:17px;border-radius:16px;margin:12px 0}.intro{background:linear-gradient(130deg,#171d40,#4839ae);color:#fff;padding:24px;border-radius:25px;margin-bottom:16px}.intro h1{font-size:31px;margin:10px 0}.intro p{color:#dedbf7}.result{text-align:center;padding:25px 20px}.result .trophy{font-size:66px}.result h1{margin-top:12px}.result .stats{text-align:left}.wordlist .word{padding:13px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}.wordlist .word:last-child{border:0}.wordlist .word div{flex:1}.sound{border-radius:12px;background:#efedff;color:var(--brand);padding:10px}.metric{margin:17px 0}.metric .row{margin-bottom:6px}.modal{position:fixed;inset:0;background:#0b1229ad;display:grid;place-items:center;padding:20px;z-index:30}.modal>.panel{width:min(100%,410px);max-height:90dvh;overflow:auto}.hidden{display:none!important}.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--nav);color:#fff;padding:12px 16px;border-radius:14px;z-index:50;max-width:90%;font-size:14px}.onboarding{max-width:490px;margin:0 auto}.emptyicon{font-size:40px}.nowrap{white-space:nowrap}.switch{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:12px}.switch input{width:22px;height:22px;accent-color:var(--brand)}.legend{font-size:11px;color:var(--muted);margin:7px 0}.barweek{height:110px;display:flex;align-items:flex-end;justify-content:space-around;gap:9px;margin:17px 0}.barweek>div{flex:1;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}.barweek i{display:block;background:linear-gradient(#9b8cff,#5949da);width:60%;max-width:42px;border-radius:7px 7px 3px 3px}.levelgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.levelpick{padding:13px 6px;text-align:center;border:1px solid var(--line);border-radius:14px;background:#fff;font-weight:850}.levelpick.on{border-color:var(--brand);background:#eeeaff;color:var(--brand)}.levelpick small{font-weight:500;display:block;font-size:10px}.top .logo,.heroArt{user-select:none}@media(min-width:700px){main{padding:32px 38px 120px}.homegrid{display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:start}.homegrid .section{margin-top:20px}.hero{min-height:213px}.heroArt{right:25px;width:118px;height:126px}.tiles{grid-template-columns:repeat(2,1fr)}.top{border-radius:0 0 22px 22px}.nav{border-radius:22px 22px 0 0}.lessonlist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.lessonlist .lesson{margin:0}.lessonlist .lesson .arrow{display:none}}@media(max-width:370px){main{padding-left:14px;padding-right:14px}.hero{padding:20px}.heroArt{right:8px;width:70px;height:80px;font-size:32px}.stat{padding:12px 8px}.stat .value{font-size:20px}.userBtn span:first-child{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body><div class="app"><header class="top"><div class="brand"><div class="logo">e.</div><div>English Trainer<small>by Digital Tools BB</small></div></div><button id="userBtn" class="userBtn" onclick="go('profile')"></button></header><main id="main"></main><nav class="nav hidden" id="nav"></nav></div><div id="modal"></div><div id="toast" class="toast hidden" role="status"></div><script>
+const LEVELS=["A1","A2","B1","B2","C1","C2"];
+const LEVEL_DESC=["Les premiers pas","La vie quotidienne","Gagner en autonomie","S'exprimer avec nuance","Aller plus loin","Maîtrise avancée"];
+const DATA=[];
+function vocab(level,title,cat,icon,desc,lines){
+ const pairs=lines.trim().split("\n").map(x=>x.split("|"));
+ DATA.push({level,title,cat,icon,desc,pairs,kind:"vocab"});
+}
+function grammar(level,title,desc,rule,lines){
+ const questions=lines.trim().split("\n").map(x=>{const [q,a,b,c,exp]=x.split("|");return {q,correct:a,options:[a,b,c],exp,type:"Choisis la bonne réponse"}});
+ DATA.push({level,title,cat:"Grammaire",icon:"✦",desc,rule,questions,kind:"grammar"});
+}
+function reading(level,title,desc,passage,lines){
+ const questions=lines.trim().split("\n").map(x=>{const [q,a,b,c,exp]=x.split("|");return {q,correct:a,options:[a,b,c],exp,type:"Compréhension écrite",passage}});
+ DATA.push({level,title,cat:"Lecture",icon:"▤",desc,passage,questions,kind:"reading"});
+}
+vocab("A1","First words","Vocabulaire","👋","Se présenter et saluer",`
+Hello|Bonjour
+Good morning|Bonjour (le matin)
+Good evening|Bonsoir
+My name is Emma|Je m'appelle Emma
+Nice to meet you|Enchanté(e)
+How are you?|Comment vas-tu ?
+I'm fine, thank you|Je vais bien, merci
+See you tomorrow|À demain
+Please|S'il vous plaît
+You're welcome|De rien
+`);
+grammar("A1","To be & to have","Être et avoir au présent","Be : I am, you/we/they are, he/she/it is. Have : I/you/we/they have, he/she/it has.",`
+I ___ French.|am|is|are|Avec I, on utilise am.
+She ___ a sister.|has|have|is|À la 3e personne du singulier, have devient has.
+They ___ at home.|are|am|is|They s'accorde avec are.
+We ___ two children.|have|has|are|We have = nous avons.
+___ you ready?|Are|Is|Am|Dans une question, le verbe be précède le sujet.
+He ___ not tired.|is|are|am|He is not = il n'est pas.
+It ___ a small dog.|is|are|am|It is pour une chose ou un animal au singulier.
+Do you ___ a car?|have|has|having|Après do, le verbe reste à la base.
+`);
+vocab("A1","Everyday life","Vocabulaire","☕","Les activités de la journée",`
+I wake up at seven|Je me réveille à sept heures
+I have breakfast|Je prends le petit-déjeuner
+I go to work|Je vais au travail
+I take the bus|Je prends le bus
+I have lunch|Je déjeune
+I go home|Je rentre chez moi
+I cook dinner|Je prépare le dîner
+I watch TV|Je regarde la télévision
+I brush my teeth|Je me brosse les dents
+I go to bed|Je vais me coucher
+`);
+grammar("A1","Present simple","Les habitudes et vérités générales","Au présent simple, ajoute -s à la 3e personne du singulier. Pour la négation et les questions, utilise do/does + base verbale.",`
+She ___ in London.|lives|live|living|She lives : ajoute -s.
+They ___ football every Sunday.|play|plays|playing|Avec they, garde la base verbale.
+He ___ like coffee.|doesn't|don't|isn't|He doesn't + base verbale.
+___ you speak English?|Do|Does|Are|Do introduit la question au présent simple avec you.
+My father ___ to work by car.|goes|go|going|Go prend -es avec he/she/it.
+I ___ work on Saturdays.|don't|doesn't|am not|I don't + base verbale.
+Does she ___ here?|work|works|working|Le -s est déjà porté par does.
+The shop ___ at nine.|opens|open|opening|The shop est singulier.
+`);
+vocab("A1","At the café","Voyage","☕","Commander un repas",`
+A glass of water|Un verre d'eau
+A cup of tea|Une tasse de thé
+The menu, please|Le menu, s'il vous plaît
+I'd like a sandwich|Je voudrais un sandwich
+How much is it?|Combien ça coûte ?
+The bill, please|L'addition, s'il vous plaît
+Can I pay by card?|Puis-je payer par carte ?
+I'm hungry|J'ai faim
+I'm thirsty|J'ai soif
+A table for two|Une table pour deux
+`);
+grammar("A1","Articles & plurals","A, an, the et les pluriels","A avant un son consonne, an avant un son voyelle. The désigne quelque chose d'identifié. Le pluriel prend souvent -s, mais certains sont irréguliers.",`
+I have ___ apple.|an|a|theirs|Apple commence par un son voyelle.
+She is ___ teacher.|a|an|some|Teacher commence par un son consonne.
+Two ___ are playing.|children|childs|child|Le pluriel de child est children.
+I saw a dog. ___ dog was black.|The|A|An|Le chien a déjà été identifié.
+Three ___ are on the table.|boxes|boxs|box|Box prend -es au pluriel.
+He is ___ honest man.|an|a|some|Le h de honest est muet.
+We need ___ umbrella.|an|a|many|Umbrella commence par un son voyelle.
+There are five ___.|people|persons's|person|People est le pluriel courant de person.
+`);
+reading("A1","A morning in town","Un petit texte du quotidien","Anna lives in a small town. Every morning, she walks to the bakery and buys bread. On Fridays, she meets her friend Leo at a café. They drink tea and talk about their week.",`
+Where does Anna live?|In a small town|In London|On a farm|Le texte dit in a small town.
+What does she buy?|Bread|Milk|Fruit|She buys bread.
+When does she meet Leo?|On Fridays|On Mondays|Every morning|On Fridays = le vendredi.
+What do they drink?|Tea|Coffee|Juice|They drink tea.
+`);
+vocab("A2","Find your way","Voyage","🧭","Demander et indiquer son chemin",`
+Go straight ahead|Allez tout droit
+Turn left at the corner|Tournez à gauche au coin
+Across from the station|En face de la gare
+Next to the pharmacy|À côté de la pharmacie
+How far is it?|C'est à quelle distance ?
+Is it within walking distance?|Est-ce accessible à pied ?
+I think I'm lost|Je crois que je suis perdu
+Take the second right|Prenez la deuxième à droite
+It's just around the corner|C'est juste au coin de la rue
+Where is the nearest bus stop?|Où est l'arrêt de bus le plus proche ?
+`);
+grammar("A2","Past simple","Raconter un événement terminé","Le past simple s'emploie pour les événements terminés. -ed pour les verbes réguliers ; les formes irrégulières s'apprennent. Après did, la base verbale revient.",`
+Yesterday I ___ a film.|watched|watch|have watch|Yesterday appelle le passé simple.
+We ___ to Spain last summer.|went|go|goed|Go → went.
+Did you ___ the match?|see|saw|seen|Après did : see.
+She ___ her keys yesterday.|lost|lose|losed|Lose → lost.
+He ___ come to the party.|didn't|doesn't|don't|Did not pour la négation passée.
+I ___ a new phone last week.|bought|buyed|buy|Buy → bought.
+They ___ very tired yesterday.|were|was|are|They were est le passé de they are.
+What time did you ___?|arrive|arrived|arriving|Did + base verbale.
+`);
+grammar("A2","Present continuous","Les actions en cours","Be + verbe en -ing pour une action en cours ou une situation temporaire.",`
+Look! It ___.|is raining|rains yesterday|rain|Look signale une action en cours.
+I ___ dinner right now.|am cooking|cook yesterday|cooking|I am cooking.
+They ___ TV at the moment.|are watching|is watching|watching|They are watching.
+___ she working today?|Is|Does|Do|Inversion de be dans la question.
+We are ___ for the bus.|waiting|wait|waited|Be + -ing.
+He ___ sleeping now.|isn't|don't|doesn't|Be porte la négation.
+What ___ you doing?|are|do|is|What are you doing?
+She normally walks, but today she ___.|is driving|drive|drives yesterday|Today oppose ici une situation temporaire.
+`);
+vocab("A2","Travel & accommodation","Voyage","✈️","À l'aéroport et à l'hôtel",`
+Boarding pass|Carte d'embarquement
+Departure gate|Porte d'embarquement
+Delayed flight|Vol retardé
+Hand luggage|Bagage à main
+I have a reservation|J'ai une réservation
+Could I check in early?|Pourrais-je m'enregistrer plus tôt ?
+Is breakfast included?|Le petit-déjeuner est-il compris ?
+I'd like a room with a view|Je voudrais une chambre avec vue
+What time is check-out?|À quelle heure faut-il libérer la chambre ?
+Could you call a taxi?|Pourriez-vous appeler un taxi ?
+`);
+grammar("A2","Future plans","Will et going to","Going to : intention déjà formée ou indice visible. Will : décision spontanée, promesse ou prédiction générale.",`
+Look at those clouds! It ___ rain.|is going to|will to|going|Les nuages sont un indice visible.
+I've booked the tickets. We ___ fly on Friday.|are going to|will to|going to|Le voyage est déjà prévu.
+The phone is ringing. I ___ answer it.|will|am go|will to|Décision prise sur le moment.
+I promise I ___ help you.|will|am|would to|Will permet d'exprimer une promesse.
+She ___ start a new job next week; she's signed the contract.|is going to|going to|will to|Intention prévue ; be going to.
+I think it ___ be a good day.|will|is|will to|Prédiction avec I think + will.
+We ___ going to visit Paris.|are|is|am|We are going to.
+Don't worry, I ___ tell anyone.|won't|don't to|am not to|Won't = will not.
+`);
+grammar("A2","Comparatives","Comparer des choses et des personnes","Adjectifs courts : -er + than ; longs : more + adjectif + than. Good → better, bad → worse. Superlatifs : the -est / the most.",`
+My car is ___ than yours.|faster|more fast|fastest|Fast → faster.
+This book is ___ interesting than that one.|more|most|muchest|Interesting est long : more interesting.
+Today is ___ than yesterday.|better|gooder|best|Good → better.
+This is the ___ building in town.|tallest|taller|tall|The tallest : superlatif.
+The second test was ___ difficult.|more|most than|difficulter|More difficult compare implicitement au premier.
+It's the ___ expensive option.|least|less than|little than|The least expensive = le moins cher.
+My room is ___ than yours.|smaller|more small|smallest|Small → smaller.
+His result is ___ than mine.|worse|badder|worst|Bad → worse.
+`);
+reading("A2","A weekend away","Préparer une escapade","Last Saturday, Tom and his sister took a train to York. Their train was delayed by forty minutes, but they still arrived before lunch. They visited a museum and stayed in a small hotel near the station. On Sunday, they walked around the city before returning home.",`
+How did they travel?|By train|By car|By plane|They took a train.
+How long was the delay?|Forty minutes|Fourteen minutes|Two hours|Forty = quarante.
+Where was the hotel?|Near the station|Near the museum|Outside the city|Near the station.
+What did they do before going home?|Walked around the city|Visited the museum again|Bought a car|On Sunday, they walked around the city.
+`);
+grammar("B1","Past simple vs Present perfect","Faire la différence entre les deux temps","Past simple : moment passé terminé (yesterday, last week). Present perfect : expérience ou résultat lié au présent, sans moment passé terminé (ever, yet, since).",`
+I ___ him yesterday.|saw|have seen|see|Yesterday est un moment passé terminé.
+She ___ her homework, so she can go out now.|has finished|have finished|finishing|Le résultat est pertinent maintenant.
+We ___ in this house since 2020.|have lived|lived|live yesterday|Since indique une situation qui continue.
+They ___ to London last year.|went|have gone|go|Last year est une période terminée.
+___ you ever been to Scotland?|Have|Did|Are|Ever + been : expérience de vie.
+I haven't received the email ___.|yet|yesterday|last Monday|Yet correspond à pas encore.
+He ___ his leg two weeks ago.|broke|has broken|breaks|Ago impose le passé simple.
+When ___ you meet her?|did|have|are|When demande un moment précis dans le passé.
+`);
+vocab("B1","At work","Professionnel","💼","Réunions, tâches et échéances",`
+We need to meet the deadline|Nous devons respecter l'échéance
+Could you send me the report?|Pourrais-tu m'envoyer le rapport ?
+I'm working on it|Je suis en train de m'en occuper
+Let's schedule a meeting|Planifions une réunion
+I'll get back to you|Je reviendrai vers toi
+We are running late|Nous avons du retard
+What is the main issue?|Quel est le problème principal ?
+Could you clarify this point?|Pourrais-tu clarifier ce point ?
+We need to take action|Nous devons agir
+Thanks for your feedback|Merci pour ton retour
+`);
+grammar("B1","Past continuous","Décrire le contexte et les interruptions","Was/were + -ing : action en cours dans le passé. Past simple : événement ponctuel qui interrompt cette action.",`
+I ___ dinner when you called.|was cooking|were cooking|am cooking|I was cooking décrit l'action en cours.
+While we ___, the lights went out.|were working|was working|are working|We were working.
+She was driving when she ___ the accident.|saw|was seeing|sees|Saw est l'événement ponctuel.
+At 8 yesterday, they ___ football.|were playing|was playing|play|Action en cours à un moment passé.
+What ___ you doing when I arrived?|were|was|did|Were you doing?
+It ___ raining when we left.|was|were|is|It was raining.
+I dropped my phone while I ___.|was walking|walks|am walking|While décrit l'action en cours.
+He ___ when the alarm rang.|was sleeping|were sleeping|sleeps|He was sleeping.
+`);
+grammar("B1","Conditionals","Exprimer une condition réelle ou imaginaire","Type 1 : if + présent, will + base verbale. Type 2 : if + past simple, would + base verbale pour une condition imaginaire.",`
+If it rains, we ___ stay home.|will|would have|are to|Type 1 : condition possible.
+If I had more time, I ___ travel more.|would|will|can to|Type 2 : hypothèse imaginaire.
+If she ___ hard, she'll pass.|studies|will study|studied|Après if, présent pour le type 1.
+If I ___ you, I would ask.|were|am|will be|If I were you est la formule usuelle.
+If we leave now, we ___ on time.|will arrive|would arrived|arriving|Will + base.
+I would buy it if it ___ cheaper.|were|will be|is to|Type 2 : condition imaginaire.
+If you ___ help, call me.|need|will need|would need|Présent après if, impératif dans la principale.
+If he knew the answer, he ___ tell us.|would|will|is|Type 2 : would.
+`);
+vocab("B1","Logistics essentials","Professionnel","📦","Le vocabulaire de l'industrie",`
+Warehouse|Entrepôt
+Stock shortage|Rupture de stock
+Lead time|Délai
+Delivery note|Bon de livraison
+Packaging requirements|Exigences d'emballage
+Stock level|Niveau de stock
+Supplier|Fournisseur
+Forklift truck|Chariot élévateur
+We need to reduce the inventory|Nous devons réduire le stock
+The shipment is ready|L'expédition est prête
+`);
+grammar("B1","Modals","Obligation, permission et conseil","Must/have to : obligation ; should : conseil ; can/could : capacité ou permission ; mustn't : interdiction ; don't have to : absence d'obligation.",`
+You ___ wear safety shoes in this area.|must|might|would|Must exprime une obligation.
+You look tired. You ___ rest.|should|mustn't|can't|Should exprime un conseil.
+You ___ park here. It's forbidden.|mustn't|don't have to|should to|Mustn't exprime une interdiction.
+We ___ work tomorrow; it's a day off.|don't have to|mustn't to|can't to|Don't have to : aucune obligation.
+___ you help me, please?|Could|Mustn't|Shouldn't|Could est une demande polie.
+She ___ swim when she was five.|could|can|must|Could exprime une capacité passée.
+It ___ rain later, I'm not sure.|might|mustn't|has to|Might exprime une possibilité.
+You ___ check the figures before the meeting.|should|should to|must to|Un modal ne prend pas to.
+`);
+reading("B1","A warehouse improvement","Analyser un projet professionnel","A factory introduced a digital stock tracking system after several shortages disrupted production. At first, some employees found it difficult to use. The logistics team organised short training sessions and collected feedback. Within two months, the number of stock discrepancies had fallen significantly. The team now plans to extend the system to a second site.",`
+Why was the system introduced?|Because shortages disrupted production|Because a new factory opened|Because employees requested a phone|Le premier énoncé explique la raison.
+What difficulty appeared initially?|Some staff found the system difficult|The factory ran out of electricity|There were no suppliers|At first = au début.
+How did the team respond?|They organised training and gathered feedback|They stopped using the system|They hired new suppliers|Ils ont organisé des formations.
+What is their next plan?|Extend the system to another site|Replace every employee|Return to paper records|Extend = étendre.
+`);
+grammar("B2","Past perfect","Ordonner deux événements passés","Had + participe passé pour une action antérieure à un autre point du passé. Past perfect continuous : had been + -ing pour insister sur la durée.",`
+When we arrived, the meeting ___.|had already started|has already started|already starts|La réunion a commencé avant notre arrivée.
+I realised I ___ my keys at home.|had left|have left|leave|L'oubli précède la réalisation.
+She was tired because she ___ all night.|had been working|has been working|works|Durée antérieure au passé.
+By the time the truck arrived, we ___ the order.|had prepared|have prepared|will prepare|Préparation achevée avant l'arrivée.
+He couldn't enter because he ___ his badge.|had forgotten|has forgotten|forgets|L'oubli est antérieur à l'impossibilité.
+They ___ for an hour when the technician arrived.|had been waiting|have been waiting|wait|On insiste sur la durée avant l'arrivée.
+I had never ___ such a problem before.|seen|saw|see|Had + participe passé : seen.
+After she had checked the figures, she ___ the report.|sent|had send|sends yesterday|L'envoi vient après la vérification.
+`);
+grammar("B2","Passive voice","Mettre l'accent sur l'action","Be au temps voulu + participe passé. L'agent peut être ajouté avec by si nécessaire.",`
+The parts ___ every morning.|are checked|check|are checking|Présent passif : are checked.
+The machine ___ yesterday.|was repaired|has repair|was repairing|Passé passif : was repaired.
+The report ___ by Friday.|will be completed|will completed|will be complete by us|Futur passif : will be + participe.
+The boxes have ___ delivered.|been|being|be|Present perfect passive : have been.
+This issue must ___ immediately.|be resolved|resolve|been resolved|Modal + be + participe.
+The documents ___ being reviewed.|are|have|do|Passif continu : are being reviewed.
+The system was designed ___ our team.|by|from|with of|By introduit l'agent.
+The equipment ___ before use.|should be tested|should tested|should be testing|Modal passif.
+`);
+vocab("B2","Business negotiation","Professionnel","🤝","Argumenter et négocier",`
+We need to find common ground|Nous devons trouver un terrain d'entente
+Could you elaborate on that?|Pourriez-vous développer ce point ?
+This proposal is subject to approval|Cette proposition est soumise à approbation
+We can make a concession|Nous pouvons faire une concession
+The benefits outweigh the costs|Les avantages l'emportent sur les coûts
+Let's weigh up the alternatives|Évaluons les différentes options
+I see your point, however…|Je comprends votre point de vue, toutefois…
+We are willing to compromise|Nous sommes disposés à faire un compromis
+We need to address the root cause|Nous devons traiter la cause profonde
+Let's agree on the next steps|Convenons des prochaines étapes
+`);
+grammar("B2","Reported speech","Rapporter les paroles de quelqu'un","Quand le verbe introducteur est au passé, on recule souvent le temps : present → past, will → would, can → could. Dans une question indirecte, ordre sujet + verbe.",`
+She said she ___ tired.|was|is being|will be yesterday|Avec said, on recule souvent is vers was.
+He said he ___ send the document the following day.|would|will to|can to|Will → would.
+She asked where I ___.|lived|did live?|was live|Question indirecte : sujet puis verbe.
+He told me ___ wait.|to|that to|for|Tell someone to do something.
+They said they ___ finished the task.|had|have to|having|Past ou present perfect → past perfect.
+She asked if I ___ help.|could|can to|will to|Can → could.
+He warned us ___ touch the machine.|not to|don't to|not|Warn someone not to do.
+He asked what time the meeting ___.|started|did start it|starting|Ordre déclaratif dans une question indirecte.
+`);
+grammar("B2","Linking ideas","Construire un discours nuancé","Although + proposition ; despite + nom/-ing ; however relie des idées contrastées ; therefore introduit une conséquence.",`
+___ the delay, we finished on time.|Despite|Although of|However the|Despite + groupe nominal.
+___ it was expensive, we bought it.|Although|Despite|Therefore|Although + sujet + verbe.
+The supplier was late; ___, we found an alternative.|however|because of|despite of|However marque le contraste.
+The machine failed; ___, production stopped.|therefore|although|despite|Therefore indique la conséquence.
+We continued working ___ the difficulties.|despite|although|however|Despite + nom.
+___, I would like to thank the team.|Finally|Despite|Because of|Finally introduit le dernier point.
+We stayed late ___ finish the report.|in order to|despite|although|In order to exprime le but.
+The process was simplified, ___ reducing costs.|thereby|although of|despite of|Thereby indique le résultat du changement.
+`);
+reading("B2","Managing change","Comprendre les nuances d'un texte professionnel","Although the proposed process change promised considerable savings, several operators raised concerns about workload and safety. Rather than dismissing these objections, management arranged a pilot trial with a small group of volunteers. The evidence gathered during the trial revealed that two assumptions were incorrect. Consequently, the final proposal was revised before wider implementation. The project still achieved savings, but its success depended on involving the people affected by the change.",`
+What concerns were raised?|Workload and safety|The price of the building|The size of the office|Operators raised concerns about workload and safety.
+What did management do?|Arranged a pilot trial|Ignored all feedback|Cancelled the project immediately|Rather than dismissing = au lieu de rejeter.
+Why was the plan revised?|Two assumptions were incorrect|No volunteers came|There was no evidence|Le test a invalidé deux hypothèses.
+What was essential to success?|Involving affected people|Avoiding all changes|Buying new software|La dernière phrase donne la condition de réussite.
+`);
+DATA.forEach((l,i)=>l.id="L"+(i+1));
+
+const KEY="englishTrainerBB_v1",cats=[["Vocabulaire","Aa","#e8e5ff"],["Grammaire","✦","#fde9d7"],["Écoute","♫","#d9f4ed"],["Lecture","▤","#e3edff"],["Expression","✎","#fde7f1"],["Professionnel","💼","#e9e9ff"],["Voyage","✈","#dff3fa"]];
+const navs=[["home","⌂","Accueil"],["learn","▤","Apprendre"],["review","↻","Réviser"],["stats","▥","Progrès"],["profile","◉","Profil"]];
+const main=document.getElementById("main"),nav=document.getElementById("nav"),modal=document.getElementById("modal");
+const esc=x=>String(x??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=()=>{let d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")};
+const dayAt=n=>{let d=new Date();d.setDate(d.getDate()+n);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-")};
+let db={profiles:[],active:null},page="home",level="B1",category="Tout",session=null,activeLesson=null,profileDraftLevel="B1",toastTimer;
+try{const x=JSON.parse(localStorage.getItem(KEY));if(validDb(x))db=x}catch(e){}
+function validDb(x){return !!(x&&Array.isArray(x.profiles)&&x.profiles.every(u=>u&&typeof u.id==="string"&&typeof u.name==="string"&&LEVELS.includes(u.level)&&[5,10,15,20,30].includes(u.goal)&&["en-GB","en-US"].includes(u.accent)&&typeof u.xp==="number"&&u.xp>=0&&u.daily&&typeof u.daily==="object"&&u.progress&&typeof u.progress==="object"&&u.errors&&typeof u.errors==="object"&&u.skills&&typeof u.skills==="object"&&Array.isArray(u.history))&&(!x.profiles.length||x.profiles.some(u=>u.id===x.active)))}
+function p(){return db.profiles.find(x=>x.id===db.active)}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){toast("Sauvegarde locale indisponible : pense à exporter tes données.")}}
+function toast(s){const t=document.getElementById("toast");t.textContent=s;t.classList.remove("hidden");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.add("hidden"),3200)}
+function create(name,lvl,goal,accent){const n=name.trim();if(!n)return;const u={id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name:n.slice(0,40),level:lvl,goal:Number(goal),accent,xp:0,daily:{},progress:{},errors:{},skills:{},history:[]};db.profiles.push(u);db.active=u.id;level=lvl;category="Tout";save();go("home")}
+function switchProfile(id){if(!db.profiles.some(u=>u.id===id))return;db.active=id;level=p().level;category="Tout";save();closeModal();go("home")}
+function go(v){if(session&&page==="quiz"&&v!=="quiz"){askExit(()=>{session=null;go(v)});return}page=v;render();window.scrollTo(0,0)}
+function render(){const u=p();document.getElementById("userBtn").innerHTML=u?'<span>'+esc(u.name)+'</span><span class="avatar">'+esc(u.name.slice(0,1).toUpperCase())+'</span>':"";nav.classList.toggle("hidden",!u||["quiz","intro","result","new"].includes(page));nav.innerHTML=navs.map(([id,i,n])=>'<button class="'+(page===id?"on":"")+'" onclick="go(\''+id+'\')" '+(page===id?'aria-current="page"':'')+'><span class="navico">'+i+'</span>'+n+'</button>').join("");
+ if(!u||page==="new"){onboard();return}
+ ({home,learn,review,stats,profile,intro,quiz,result,dictionary}[page]||home)();
+}
+const shortLevel=l=>LEVEL_DESC[LEVELS.indexOf(l)];
+function onboard(){main.innerHTML='<div class="onboarding"><div class="intro"><span class="eyebrow">WELCOME!</span><h1>Un peu chaque jour.<br>De grands progrès.</h1><p>Ton anglais, à ton rythme.</p></div><div class="panel"><h2>'+(p()?"Nouveau profil":"Faisons connaissance")+'</h2><form id="createForm"><label class="field">Ton prénom<input id="name" maxlength="40" placeholder="Ex. Bryan" required autocomplete="given-name"></label><label class="field">Niveau actuel<select id="newLevel">'+LEVELS.map(l=>'<option '+(l==="B1"?"selected":"")+' value="'+l+'">'+l+' · '+shortLevel(l)+(l==="C1"||l==="C2"?" (contenu à venir)":"")+'</option>').join("")+'</select></label><p class="legend">Tu pourras passer un test de positionnement après la création.</p><div class="split"><label class="field">Objectif / jour<select id="goal">'+[5,10,15,20,30].map(m=>'<option '+(m===15?"selected":"")+'>'+m+'</option>').join("")+'</select></label><label class="field">Accent<select id="accent"><option value="en-GB">🇬🇧 UK</option><option value="en-US">🇺🇸 US</option></select></label></div><button class="primary full" type="submit">Let’s go! →</button></form>'+(p()?'<button class="secondary full" style="margin-top:10px" onclick="go(\'profile\')">Annuler</button>':'')+'</div></div>';document.getElementById("createForm").onsubmit=e=>{e.preventDefault();create(document.getElementById("name").value,document.getElementById("newLevel").value,document.getElementById("goal").value,document.getElementById("accent").value)}}
+function done(l){return !!p().progress[l.id]?.passed}
+function recommended(){let ls=DATA.filter(l=>l.level===p().level);if(!ls.length)ls=DATA.filter(l=>l.level==="B2");return ls.find(l=>!done(l))||ls[0]}
+function daily(){return p().daily[today()]||{sec:0,correct:0,total:0}}
+function streak(){let i=daily().total?0:-1,n=0;while(p().daily[dayAt(i)]?.total&&n<3660){n++;i--}return n}
+function minutes(s){return Math.floor((s||0)/60)}
+function pct(n,d){return d?Math.round(n/d*100):0}
+function statBox(symbol,value,label){return '<div class="stat"><span class="symbol">'+symbol+'</span><div class="value">'+value+'</div><small>'+label+'</small></div>'}
+function tileHTML(c){return '<button class="tile" onclick="openCategory(\''+c[0]+'\')"><span class="ico" style="--t:'+c[2]+'">'+c[1]+'</span><span class="arrow">›</span><b>'+c[0]+'</b><small>'+({"Vocabulaire":"Mots & phrases","Grammaire":"Temps & structures","Écoute":"Entraîne ton oreille","Lecture":"Textes & questions","Expression":"Écoute, répète, écris","Professionnel":"Anglais au travail","Voyage":"Situations utiles"}[c[0]])+'</small></button>'}
+function home(){let u=p(),l=recommended(),d=daily(),percent=Math.min(100,pct(d.sec,u.goal*60)),errors=Object.keys(u.errors).length;main.innerHTML='<div class="row"><div><div class="eyebrow" style="color:#6251d0">TON ESPACE</div><h1>Hello, '+esc(u.name)+'! <span style="font-size:.77em">👋</span></h1><p class="subtitle">Ready for your next English lesson?</p></div><span class="pill">'+u.level+'</span></div><div class="homegrid"><div><div class="hero"><div class="heroArt">Aa<span style="font-size:15px;position:absolute;bottom:9px;right:13px;letter-spacing:0">✦</span></div><div class="heroContent"><span class="eyebrow">À TOI DE JOUER · '+l.level+'</span><h2>'+esc(l.title)+'</h2><p>'+esc(l.desc)+'</p><button class="whiteBtn" onclick="openLesson(\''+l.id+'\')">Commencer →</button></div></div><div class="stats">'+statBox("🔥",streak(),"Jours de suite")+statBox("✦",u.xp,"Points XP")+statBox("✓",Object.values(u.progress).filter(v=>v.passed).length,"Leçons réussies")+'</div><div class="panel daily"><div class="ring" style="--pct:'+percent+'%"><b>'+percent+'%</b></div><div><h3>Objectif du jour</h3><p class="muted">'+minutes(d.sec)+' / '+u.goal+' min · '+d.total+' exercices</p><div class="progress" style="margin-top:9px"><i style="width:'+percent+'%"></i></div></div></div>'+(errors?'<button class="lesson" style="margin-top:16px" onclick="go(\'review\')"><span class="ico">↻</span><div class="grow"><b>Réviser mes erreurs</b><small>'+errors+' exercice'+(errors>1?'s':'')+' à retravailler</small></div><span class="arrow">›</span></button>':'')+'</div><div class="section"><div class="sectionhead"><h2>À toi de choisir</h2><button class="link" onclick="openCategory(\'Tout\')">Tout voir →</button></div><div class="tiles">'+cats.map(tileHTML).join("")+'</div></div></div><div class="section"><div class="sectionhead"><h2>Ton niveau</h2><button class="link" onclick="startPlacement()">Faire le test →</button></div><div class="panel"><div class="row"><div><h3>'+u.level+' · '+shortLevel(u.level)+'</h3><small>'+DATA.filter(a=>a.level===u.level&&done(a)).length+' / '+DATA.filter(a=>a.level===u.level).length+' leçons réussies</small></div><span class="pill">'+(DATA.some(a=>a.level===u.level)?"En cours":"À venir")+'</span></div><div class="progress" style="margin-top:13px"><i style="width:'+pct(DATA.filter(a=>a.level===u.level&&done(a)).length,DATA.filter(a=>a.level===u.level).length)+'%"></i></div></div></div>'}
+function openCategory(c){category=c;level=p().level;if(!DATA.some(l=>l.level===level))level="B2";go("learn")}
+function changeLevel(l){level=l;render()}
+function changeCat(c){category=c;render()}
+function matches(l,c){return c==="Tout"||l.cat===c||(["Écoute","Expression"].includes(c)&&l.kind==="vocab")}
+function learn(){let ls=DATA.filter(l=>l.level===level&&matches(l,category));main.innerHTML='<h1>Apprendre</h1><p class="subtitle">Choisis ton niveau et avance à ton rythme.</p><div class="chips">'+LEVELS.map(l=>'<button class="chip '+(l===level?"on":"")+'" onclick="changeLevel(\''+l+'\')">'+l+'</button>').join("")+'</div><div class="sectionhead"><h2>'+level+' · '+shortLevel(level)+'</h2><span class="pill">'+DATA.filter(l=>l.level===level&&done(l)).length+'/'+DATA.filter(l=>l.level===level).length+'</span></div><div class="chips">'+["Tout",...cats.map(c=>c[0])].map(c=>'<button class="chip '+(c===category?"on":"")+'" onclick="changeCat(\''+c+'\')">'+c+'</button>').join("")+'</div>'+(ls.length?'<div class="lessonlist">'+ls.map(l=>'<button class="lesson" onclick="openLesson(\''+l.id+'\',\''+category+'\')"><span class="ico">'+(category==="Écoute"?"♫":category==="Expression"?"✎":l.icon)+'</span><div class="grow"><b>'+esc(l.title)+'</b><small>'+esc(l.desc)+'</small></div>'+(done(l)?'<span class="pill ok">✓</span>':'<span class="arrow">›</span>')+'</button>').join("")+'</div>':'<div class="panel listEmpty"><div class="big">✦</div><h3>'+(["C1","C2"].includes(level)?"Ce niveau arrive bientôt":"Pas encore de leçon ici")+'</h3><p class="muted">Les niveaux A1 à B2 sont disponibles dans cette version.</p></div>')+'<button class="secondary full" style="margin-top:18px" onclick="go(\'dictionary\')">📖 Mon dictionnaire de leçons</button>'}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function bank(l,mode="Tout"){if(l.kind!=="vocab")return l.questions.map((q,i)=>({...q,id:l.id+"-"+i,lesson:l.id,skill:l.cat,level:l.level}));let list=[];l.pairs.forEach(([en,fr],i)=>{let others=shuffle(l.pairs.filter((_,k)=>i!==k)).slice(0,3);let base={lesson:l.id,level:l.level,exp:en+" = "+fr,en,fr};list.push({...base,id:l.id+"-v"+i,q:fr,correct:en,options:[en,...others.map(a=>a[0])],skill:"Vocabulaire",type:"Traduis en anglais"});list.push({...base,id:l.id+"-l"+i,q:"Que viens-tu d’entendre ?",correct:fr,options:[fr,...others.map(a=>a[1])],audio:en,skill:"Écoute",type:"Écoute puis traduis"});list.push({...base,id:l.id+"-e"+i,q:fr,correct:en,write:true,skill:"Expression",type:"Écris en anglais"});});if(mode==="Écoute")return list.filter(q=>q.audio);if(mode==="Expression")return list.filter(q=>q.write);return list}
+function selectQuestions(l,mode){let b=bank(l,mode);if(l.kind!=="vocab"||mode==="Écoute"||mode==="Expression")return shuffle(b);return shuffle(l.pairs.map((_,i)=>b[i*3+i%3]))}
+function openLesson(id,mode="Tout"){let l=DATA.find(a=>a.id===id);if(!l)return;activeLesson={id,mode};go("intro")}
+function intro(){let l=DATA.find(a=>a.id===activeLesson?.id);if(!l){go("learn");return}let mode=activeLesson.mode;main.innerHTML='<div class="quiz"><button class="link" onclick="go(\'learn\')">← Retour aux leçons</button><div class="intro"><span class="eyebrow">'+l.level+' · '+esc(mode==="Tout"?l.cat:mode)+'</span><h1>'+esc(l.title)+'</h1><p>'+esc(l.desc)+'</p></div><div class="panel"><div class="row"><h3>Ta leçon</h3><span class="pill">'+(l.kind==="vocab"?l.pairs.length:l.questions.length)+' exercices</span></div>'+(l.rule?'<div class="banner">'+esc(l.rule)+'</div>':l.passage?'<div class="passage">'+esc(l.passage)+'</div>':mode==="Écoute"?'<p class="subtitle">Écoute chaque phrase avant de choisir sa traduction.</p>':'<p class="subtitle">Découvre les expressions, puis entraîne-toi.</p>')+(l.pairs&&mode!=="Écoute"?'<div class="wordlist">'+l.pairs.map((pair,i)=>'<div class="word"><div><b>'+esc(pair[0])+'</b><small style="display:block">'+esc(pair[1])+'</small></div><button class="sound" aria-label="Écouter" onclick="speakPair('+i+')">♫</button></div>').join("")+'</div>':'')+'<button class="primary full" style="margin-top:17px" onclick="beginLesson()">Start lesson →</button></div></div>'}
+function speak(t){if(!("speechSynthesis" in window)){toast("Lecture vocale non disponible sur ce navigateur.");return false}try{speechSynthesis.cancel();let v=new SpeechSynthesisUtterance(t);v.lang=p().accent;v.rate=.88;let voices=speechSynthesis.getVoices();let voice=voices.find(x=>x.lang.replace("_","-")===v.lang)||voices.find(x=>x.lang.startsWith("en"));if(voice)v.voice=voice;v.onerror=()=>toast("La lecture vocale n’a pas pu démarrer.");speechSynthesis.speak(v);return true}catch(e){toast("Impossible de lire l’audio.");return false}}
+function speakPair(i){let l=DATA.find(a=>a.id===activeLesson?.id);if(l?.pairs[i])speak(l.pairs[i][0])}
+function beginLesson(){let l=DATA.find(a=>a.id===activeLesson.id);startSession(selectQuestions(l,activeLesson.mode),l.title,"lesson",l.id)}
+function startSession(qs,title,kind,lesson=null){if(!qs.length)return;session={qs:qs.map(q=>({...q,options:q.options?shuffle(q.options):undefined})),title,kind,lesson,index:0,score:0,answered:false,chosen:null,results:[],start:Date.now(),last:Date.now(),sec:0};go("quiz")}
+function current(){return session?.qs[session.index]}
+function quiz(){let s=session,q=current();if(!s||!q){go("home");return}let html='<div class="quiz"><div class="quizbar"><button class="x" aria-label="Quitter" onclick="go(\'home\')">×</button><div class="progress"><i style="width:'+pct(s.index+(s.answered?1:0),s.qs.length)+'%"></i></div><b>'+ (s.index+1)+'/'+s.qs.length+'</b></div><div class="quizcard"><div class="row"><span class="pill">'+q.level+' · '+esc(q.skill)+'</span><small>'+esc(s.title)+'</small></div><p class="questionLabel" style="margin-top:18px">'+esc(q.type)+'</p>'+(q.passage?'<div class="passage">'+esc(q.passage)+'</div>':'')+'<h2>'+esc(q.q)+'</h2>'+(q.audio?'<button class="audio" onclick="playQuestion()">♫ &nbsp; Écouter la phrase</button>':'')+(q.write?'<form id="writeForm"><input class="answerInput" id="answerInput" placeholder="Ta réponse en anglais…" autocomplete="off" autocapitalize="off" spellcheck="false" '+(s.answered?'disabled value="'+esc(s.chosen)+'"':'required')+'>'+(s.answered?'':'<button class="primary full" style="margin-top:12px" type="submit">Vérifier</button><button type="button" class="link full" onclick="answer(\'\')">Je ne sais pas</button>')+'</form>':q.options.map((o,i)=>'<button class="option '+(s.answered?(o===q.correct?"correct":o===s.chosen?"wrong":""):"")+'" '+(s.answered?"disabled":"")+' onclick="pick('+i+')"><span class="letter">'+(s.answered&&o===q.correct?"✓":String.fromCharCode(65+i))+'</span>'+esc(o)+'</button>').join(""))+(s.answered?'<div class="feedback '+(s.ok?"":"bad")+'"><h3>'+(s.ok?["Excellent! 🎉","Great job! ✨","Spot on! ✓","Well done! 🙌"][s.index%4]:"Pas encore, mais tu progresses !")+'</h3>'+(s.ok?'':'<p><b>Réponse : '+esc(q.correct)+'</b></p>')+'<p>'+esc(q.exp)+'</p>'+(q.en?'<button class="link" onclick="speakCurrent()">♫ Écouter et répéter</button>':'')+'<button class="primary full" onclick="nextQuestion()">'+(s.index===s.qs.length-1?"Voir mes résultats":"Continuer →")+'</button></div>':'')+'</div></div>';main.innerHTML=html;let f=document.getElementById("writeForm");if(f&&!s.answered)f.onsubmit=e=>{e.preventDefault();answer(document.getElementById("answerInput").value)}}
+function playQuestion(){if(current()?.audio)speak(current().audio)}
+function speakCurrent(){if(current()?.en)speak(current().en)}
+function pick(i){let q=current();if(q?.options&&i>=0&&i<q.options.length)answer(q.options[i])}
+function norm(str){return String(str).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/[.,?!…:;]/g,"").replace(/\s+/g," ").trim().replace(/\bi'm\b/g,"i am").replace(/\bcan't\b/g,"cannot").replace(/\bwe're\b/g,"we are").replace(/\bI'd\b/gi,"i would").replace(/\bI'll\b/gi,"i will").replace(/\bwouldn't\b/g,"would not").replace(/\bdon't\b/g,"do not").replace(/\bdoesn't\b/g,"does not").replace(/\bit's\b/g,"it is").replace(/\bthat's\b/g,"that is")}
+function answer(v){let s=session,q=current();if(!s||s.answered||!q)return;s.answered=true;s.chosen=v;s.ok=norm(v)===norm(q.correct);if(s.ok)s.score++;s.results.push({q,ok:s.ok});const spent=Math.min(180,Math.max(1,Math.round((Date.now()-s.last)/1000)));s.sec+=spent;quiz();setTimeout(()=>{document.querySelector(".feedback")?.scrollIntoView({block:"nearest",behavior:"smooth"})},30)}
+function nextQuestion(){let s=session;if(!s?.answered)return;if(s.index+1>=s.qs.length){finish();return}if("speechSynthesis"in window)speechSynthesis.cancel();s.index++;s.answered=false;s.chosen=null;s.last=Date.now();quiz();window.scrollTo(0,0)}
+function finish(){let s=session,u=p();if(!s||s.finished)return;s.finished=true;let ratio=pct(s.score,s.qs.length);if(s.kind!=="placement"){const d=u.daily[today()]||{sec:0,correct:0,total:0};d.sec+=s.sec;d.correct+=s.score;d.total+=s.qs.length;u.daily[today()]=d;u.xp+=s.score*10;for(let {q,ok} of s.results){let sk=u.skills[q.skill]||{correct:0,total:0};sk.total++;if(ok)sk.correct++;u.skills[q.skill]=sk;if(ok)delete u.errors[q.id];else u.errors[q.id]={q,misses:(u.errors[q.id]?.misses||0)+1};}if(s.lesson){let old=u.progress[s.lesson]||{attempts:0,best:0,passed:false};u.progress[s.lesson]={attempts:old.attempts+1,best:Math.max(old.best,ratio),passed:old.passed||ratio>=70,last:today()}}u.history.unshift({title:s.title,score:s.score,total:s.qs.length,date:today()});u.history=u.history.slice(0,100)}else{s.suggested=placementLevel(s.results)}save();page="result";render();window.scrollTo(0,0)}
+function result(){let s=session;if(!s?.finished){go("home");return}let r=pct(s.score,s.qs.length);main.innerHTML='<div class="quiz"><div class="panel result"><div class="trophy">'+(r>=70?"🏆":"🌱")+'</div><h1>'+(s.kind==="placement"?"Test terminé !":r>=70?"Brilliant!":"Keep going!")+'</h1><p class="subtitle">'+esc(s.title)+'</p><div class="stats">'+statBox("✓",s.score+"/"+s.qs.length,"Bonnes réponses")+statBox("🎯",r+"%","Réussite")+statBox("✦",s.kind==="placement"?"—":"+"+s.score*10,"XP")+'</div>'+(s.kind==="placement"?'<div class="banner"><h3>Niveau suggéré : '+s.suggested+'</h3>Indication basée sur ce court test écrit, pas une certification CECRL.</div><button class="primary full" onclick="applyPlacement()">Choisir '+s.suggested+'</button>': '<div class="banner">'+(r>=70?"Tu as réussi cette session !":"Continue à t’entraîner : l’objectif est de 70 %.")+'<br>'+ (s.qs.length-s.score)+' erreur(s) à revoir.</div>')+'<button class="secondary full" style="margin-top:10px" onclick="leaveResult(\''+(s.kind==="placement"?"profile":"home")+'\')">Retour '+(s.kind==="placement"?"au profil":"à l’accueil")+'</button></div>'+(s.kind!=="placement"&&s.score<s.qs.length?'<button class="lesson" style="margin-top:15px" onclick="leaveResult(\'review\')"><span class="ico">↻</span><div class="grow"><b>Revoir mes erreurs</b><small>Repars sur de bonnes bases.</small></div><span class="arrow">›</span></button>':'')+'</div>'}
+function leaveResult(v){session=null;go(v)}
+function askExit(cb){modal.innerHTML='<div class="modal"><div class="panel"><h2>Quitter la leçon ?</h2><p class="subtitle">Cette session ne sera pas enregistrée.</p><div class="split" style="margin-top:20px"><button class="secondary" id="keep">Continuer</button><button class="primary" id="exit">Quitter</button></div></div></div>';document.getElementById("keep").onclick=closeModal;document.getElementById("exit").onclick=()=>{closeModal();page="home";cb()}}
+function closeModal(){modal.innerHTML=""}
+function review(){let errors=Object.values(p().errors);main.innerHTML='<h1>Réviser</h1><p class="subtitle">Les erreurs sont des occasions d’apprendre.</p><div class="hero"><div class="heroArt">↻</div><div class="heroContent"><span class="eyebrow">RÉVISION PERSONNALISÉE</span><h2>'+errors.length+' exercice'+(errors.length===1?"":"s")+' à revoir</h2><p>Une bonne réponse retire l’exercice de tes erreurs.</p>'+(errors.length?'<button class="whiteBtn" onclick="startReview()">Réviser maintenant →</button>':'<button class="whiteBtn" onclick="openCategory(\'Tout\')">Faire une leçon →</button>')+'</div></div><div class="section"><h2>À retravailler</h2>'+(errors.length?errors.slice(0,50).map(e=>'<div class="lesson"><span class="ico">↻</span><div class="grow"><b>'+esc(e.q.audio?"Exercice d’écoute":e.q.q)+'</b><small>'+esc(e.q.skill)+' · '+e.q.level+'</small></div><span class="pill">'+e.misses+'×</span></div>').join(""):'<div class="panel listEmpty"><div class="big">🌿</div><h3>Tout est à jour !</h3><p class="muted">Tes erreurs apparaîtront ici après une leçon.</p></div>')+'</div>'}
+function startReview(){startSession(shuffle(Object.values(p().errors).map(e=>e.q)).slice(0,15),"Mes erreurs","review")}
+function dictionary(){let ls=DATA.filter(l=>l.pairs);main.innerHTML='<button class="link" onclick="go(\'learn\')">← Apprendre</button><h1>Dictionnaire</h1><p class="subtitle">Recherche dans les expressions de toutes les leçons.</p><label class="field"><input id="searchword" placeholder="Ex. deadline, réunion…" autocomplete="off"></label><div id="dictList" class="panel wordlist"></div>';let input=document.getElementById("searchword");input.oninput=()=>drawDict(ls,input.value);drawDict(ls,"")}
+let dictWords=[];
+function drawDict(ls,query){dictWords=ls.flatMap(l=>l.pairs.map(a=>[...a,l.level])).filter(a=>!query||a.join(" ").toLowerCase().includes(query.toLowerCase().trim()));document.getElementById("dictList").innerHTML=dictWords.length?dictWords.map((a,i)=>'<div class="word"><div><b>'+esc(a[0])+'</b><small style="display:block">'+esc(a[1])+' · '+a[2]+'</small></div><button class="sound" onclick="dictSpeak('+i+')" aria-label="Écouter">♫</button></div>').join(""):'Aucun résultat.'}
+function dictSpeak(i){if(dictWords[i])speak(dictWords[i][0])}
+function stats(){let u=p(),days=Object.values(u.daily),total=days.reduce((a,d)=>a+d.total,0),correct=days.reduce((a,d)=>a+d.correct,0),sec=days.reduce((a,d)=>a+d.sec,0),week=Array.from({length:7},(_,i)=>{let key=dayAt(i-6);return {key,sec:u.daily[key]?.sec||0}}),max=Math.max(60,...week.map(d=>d.sec));main.innerHTML='<h1>Tes progrès</h1><p class="subtitle">Every little step counts.</p><div class="stats">'+statBox("✦",u.xp,"Points XP")+statBox("🎯",total?pct(correct,total)+"%":"—","Réussite")+statBox("◷",minutes(sec),"Minutes")+'</div><div class="section"><div class="panel"><div class="row"><h2>Les 7 derniers jours</h2><span class="pill">'+streak()+' 🔥</span></div><div class="barweek">'+week.map(d=>'<div><small>'+minutes(d.sec)+'m</small><i style="height:'+Math.max(3,Math.round(d.sec/max*70))+'px;background:'+(d.sec?"":"#e6e9f1")+'"></i><small>'+new Date(d.key+"T12:00:00").toLocaleDateString("fr-FR",{weekday:"short"}).replace(".","")+'</small></div>').join("")+'</div></div></div><div class="section"><div class="sectionhead"><h2>Compétences</h2></div><div class="panel">'+["Vocabulaire","Grammaire","Écoute","Lecture","Expression"].map(c=>{let s=u.skills[c]||{correct:0,total:0},v=pct(s.correct,s.total);return '<div class="metric"><div class="row"><b>'+c+'</b><small>'+(s.total?v+"% · "+s.total+" exercices":"Non testé")+'</small></div><div class="progress"><i style="width:'+v+'%"></i></div></div>'}).join("")+'<p class="legend">Taux de bonnes réponses, pas une mesure officielle de niveau.</p></div></div><div class="section"><h2>Historique</h2>'+(u.history.length?u.history.slice(0,20).map(h=>'<div class="lesson"><span class="ico">✓</span><div class="grow"><b>'+esc(h.title)+'</b><small>'+esc(h.date)+'</small></div><span class="pill '+(pct(h.score,h.total)>=70?"ok":"")+'">'+h.score+'/'+h.total+'</span></div>').join(""):'<p class="subtitle">Tes séances terminées apparaîtront ici.</p>')+'</div>'}
+function profile(){let u=p();main.innerHTML='<h1>Mon profil</h1><p class="subtitle">Adapte ton expérience à tes besoins.</p><div class="panel section"><div class="row"><div class="avatar" style="width:60px;height:60px;font-size:26px">'+esc(u.name[0].toUpperCase())+'</div><div style="flex:1"><h2>'+esc(u.name)+'</h2><p class="muted">'+u.level+' · '+shortLevel(u.level)+'</p></div><span class="pill">'+u.xp+' XP</span></div><form id="settings"><label class="field">Prénom<input id="editName" maxlength="40" value="'+esc(u.name)+'" required></label><div class="split"><label class="field">Niveau<select id="editLevel">'+LEVELS.map(l=>'<option '+(l===u.level?"selected":"")+'>'+l+'</option>').join("")+'</select></label><label class="field">Objectif (minutes)<select id="editGoal">'+[5,10,15,20,30].map(m=>'<option '+(m===u.goal?"selected":"")+'>'+m+'</option>').join("")+'</select></label></div><label class="field">Accent<select id="editAccent"><option value="en-GB" '+(u.accent==="en-GB"?"selected":"")+'>🇬🇧 Britannique</option><option value="en-US" '+(u.accent==="en-US"?"selected":"")+'>🇺🇸 Américain</option></select></label><button class="primary full" type="submit">Enregistrer</button></form><button class="secondary full" style="margin-top:10px" onclick="startPlacement()">Faire un test de niveau</button></div><div class="section"><h2>Profils</h2><div class="panel" style="margin-top:10px">'+db.profiles.map((x,i)=>'<div class="setting row"><div><b>'+esc(x.name)+'</b><small style="display:block">'+x.level+'</small></div>'+(x.id===u.id?'<span class="pill ok">Actif</span>':'<button class="secondary" onclick="switchIndex('+i+')">Choisir</button>')+'</div>').join("")+'<button class="secondary full" style="margin-top:12px" onclick="go(\'new\')">+ Ajouter un profil</button></div></div><div class="section"><h2>Mes données</h2><div class="panel" style="margin-top:10px"><p class="muted">Les données restent sur cet appareil. Exporte régulièrement une sauvegarde, notamment avant de changer de téléphone.</p><div class="split" style="margin-top:12px"><button class="secondary" onclick="exportData()">Exporter</button><button class="secondary" onclick="document.getElementById(\'importFile\').click()">Restaurer</button></div><input id="importFile" type="file" accept=".json,application/json" hidden><button class="link danger" onclick="deleteProfile()">Supprimer ce profil</button></div><p class="legend">English Trainer BB · V1.0 · Contenu A1–B2 · Aucun compte en ligne.</p></div>';document.getElementById("settings").onsubmit=e=>{e.preventDefault();let n=document.getElementById("editName").value.trim();if(!n)return;u.name=n.slice(0,40);u.level=document.getElementById("editLevel").value;u.goal=Number(document.getElementById("editGoal").value);u.accent=document.getElementById("editAccent").value;level=u.level;save();render();toast("Profil enregistré ✓")};document.getElementById("importFile").onchange=importData}
+function switchIndex(i){if(db.profiles[i])switchProfile(db.profiles[i].id)}
+function exportData(){let a=document.createElement("a"),url=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:"application/json"}));a.href=url;a.download="English_Trainer_BB_sauvegarde_"+today()+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!validDb(x))throw Error();modal.innerHTML='<div class="modal"><div class="panel"><h2>Restaurer la sauvegarde ?</h2><p class="subtitle">Les profils actuels seront remplacés par les '+x.profiles.length+' profil(s) du fichier.</p><div class="split" style="margin-top:18px"><button class="secondary" onclick="closeModal()">Annuler</button><button class="primary" id="restore">Restaurer</button></div></div></div>';document.getElementById("restore").onclick=()=>{db=x;save();closeModal();level=p()?.level||"B1";go("home");toast("Sauvegarde restaurée ✓")}}catch(err){toast("Fichier de sauvegarde invalide.")}};r.readAsText(f)}
+function deleteProfile(){modal.innerHTML='<div class="modal"><div class="panel"><h2>Supprimer '+esc(p().name)+' ?</h2><p class="subtitle">Toute la progression de ce profil sera perdue si tu n’as pas de sauvegarde.</p><div class="split" style="margin-top:18px"><button class="secondary" onclick="closeModal()">Annuler</button><button id="del" class="primary">Supprimer</button></div></div></div>';document.getElementById("del").onclick=()=>{db.profiles=db.profiles.filter(x=>x.id!==db.active);db.active=db.profiles[0]?.id||null;save();closeModal();level=p()?.level||"B1";go("home")}}
+function startPlacement(){let qs=[];for(let l of LEVELS.slice(0,4)){let grams=DATA.filter(x=>x.level===l&&x.kind==="grammar");for(let j=0;j<3;j++){let g=grams[j%grams.length];qs.push(bank(g)[j%g.questions.length])}}startSession(qs,"Test de positionnement","placement")}
+function placementLevel(results){let chosen="A1";for(let i=0;i<4;i++){let lev=LEVELS[i],a=results.filter(r=>r.q.level===lev);if(a.filter(r=>r.ok).length>=2)chosen=lev;else break}return chosen}
+function applyPlacement(){if(session?.suggested){p().level=session.suggested;level=p().level;category="Tout";save();leaveResult("home")}}
+if(p())level=p().level;
+render();
+
+if("serviceWorker" in navigator && location.protocol!=="file:")navigator.serviceWorker.register("./sw.js").catch(()=>{});</script></body></html>
